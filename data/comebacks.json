@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-23",
+ "lastUpdated": "2026-11-30",
  "trackedArtists": {
   "note": "名单仅为参考：回归按每月新闻收集，没有固定名单；以后可在此维护固定追踪名单。",
   "groups": [
@@ -61,6 +61,320 @@
  "notice": "官方 MV 链接：研究快照没有提供可复用 URL，所以这一版不猜链接；有确认链接后再补。",
  "items": [
   {
+   "id": "cb-76",
+   "artist": "KISS OF LIFE",
+   "title": "数字单曲《Greedy》",
+   "sortKey": "2026-11-25T18:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "已发行",
+     "ok": true
+    },
+    {
+     "text": "女团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-11-16"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-11-25 18:00 · KST",
+     "note": "西雅图：11/25 周三 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "数字单曲"
+    },
+    {
+     "label": "状态",
+     "value": "已发行（MV 已公开）"
+    }
+   ],
+   "note": "组合首次冬季回归，S2 Entertainment 称走温暖、慵懒的冬日曲风。",
+   "search": "KISS OF LIFE 키스오브라이프 KIOF Greedy winter single",
+   "sources": [
+    {
+     "label": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/entertainment/kiss-of-life-to-make-first-winter-comeback-with-greedy/12974448"
+    }
+   ]
+  },
+  {
+   "id": "cb-77",
+   "artist": "izna（이즈나）",
+   "title": "出道 2 周年特别数字单曲《IWALY (Remain in Love)》（사랑으로 남길）",
+   "sortKey": "2026-11-25T18:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "已发行",
+     "ok": true
+    },
+    {
+     "text": "女团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "发行日期",
+     "value": "2026-11-25 18:00 · KST",
+     "note": "西雅图：11/25 周三 01:00 PST；当天为出道 2 周年"
+    },
+    {
+     "label": "类型",
+     "value": "特别数字单曲"
+    },
+    {
+     "label": "状态",
+     "value": "已发行；11/27 音乐银行起打歌"
+    }
+   ],
+   "search": "izna 이즈나 IWALY Remain in Love 사랑으로 남길 2nd anniversary",
+   "sources": [
+    {
+     "label": "OSEN（韩文）",
+     "url": "https://www.osen.co.kr/article/G1112914609"
+    },
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1889217wpp/izna-teases-special-single-iwaly-remain-in-love-for-2nd-anniversary"
+    }
+   ]
+  },
+  {
+   "id": "cb-78",
+   "artist": "WITH US（Apink 朴初珑·尹普美·金南珠·吴夏荣 / Wheein / Hui）",
+   "title": "圣诞企划专辑《2026 Winter With Us: Christmas Recipe》",
+   "sortKey": "2026-12-01T00:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "COLLAB",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-11-24（精彩片段）/ 11-27（MV 预告）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-01",
+     "note": "发行时刻来源未写"
+    },
+    {
+     "label": "类型",
+     "value": "圣诞企划专辑（主打《Christmas Recipe》）"
+    },
+    {
+     "label": "状态",
+     "value": "即将发行"
+    }
+   ],
+   "note": "With US Entertainment 旗下艺人的首张圣诞企划，另有 Apink 四人《Christmas Candlelight》、Wheein《Close to Midnight (23:59)》、Hui《My Winter》。",
+   "search": "With US Christmas Recipe Apink Wheein Hui 위드어스 크리스마스 레시피",
+   "sources": [
+    {
+     "label": "Sports Chosun（英文）",
+     "url": "https://www.sportschosun.com/en/k-pop/2026-11-27/202611270100170290015731"
+    }
+   ]
+  },
+  {
+   "id": "cb-79",
+   "artist": "ONF（온앤오프）",
+   "title": "特别专辑《White》（翻唱 Fin.K.L《White》）",
+   "sortKey": "2026-12-02T18:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "男团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-11-20"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-02 18:00 · KST",
+     "note": "西雅图：12/2 周三 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "特别专辑（冬季翻唱）"
+    },
+    {
+     "label": "状态",
+     "value": "即将发行"
+    }
+   ],
+   "note": "翻唱 Fin.K.L 冬季名曲《White》，WYATT 新写了说唱段落。",
+   "search": "ONF 온앤오프 White Fin.K.L remake special album",
+   "sources": [
+    {
+     "label": "OSEN（韩文）",
+     "url": "https://www.osen.co.kr/article/G1112912913"
+    },
+    {
+     "label": "allkpop",
+     "url": "https://www.allkpop.com/article/2026/11/onf-remake-finkls-white-with-cozy-christmas-teasers-for-december-special-album"
+    }
+   ]
+  },
+  {
+   "id": "cb-80",
+   "artist": "Chuu（츄）",
+   "title": "数字单曲《Christmas Tree》",
+   "sortKey": "2026-12-08T18:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "SOLO",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "发行日期",
+     "value": "2026-12-08 18:00 · KST",
+     "note": "西雅图：12/8 周二 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "数字单曲（圣诞歌）"
+    },
+    {
+     "label": "状态",
+     "value": "即将发行"
+    }
+   ],
+   "note": "约 11 个月来首次 solo 新歌，本人作词作曲，也是她第一首圣诞季 solo 曲。",
+   "search": "Chuu 츄 Christmas Tree digital single December",
+   "sources": [
+    {
+     "label": "allkpop",
+     "url": "https://www.allkpop.com/article/2026/11/chuu-announces-surprise-december-8-comeback-with-self-written-carol-christmas-tree"
+    },
+    {
+     "label": "Maeil Business（英文）",
+     "url": "https://www.mk.co.kr/en/musics/12221460"
+    }
+   ]
+  },
+  {
+   "id": "cb-81",
+   "artist": "KIM JI WOONG（金知雄，ZEROBASEONE）",
+   "title": "首张 EP《NOISE IN BLUE》",
+   "sortKey": "2026-12-14T12:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "SOLO",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-11-23"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-14 12:00 · KST",
+     "note": "西雅图：12/13 周日 19:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "首张 solo EP"
+    },
+    {
+     "label": "状态",
+     "value": "已官宣"
+    }
+   ],
+   "search": "Kim Ji Woong 김지웅 ZEROBASEONE NOISE IN BLUE 1st EP",
+   "sources": [
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1889682wpp/zerobaseones-kim-ji-woong-announces-release-date-for-1st-ep-noise-in-blue"
+    },
+    {
+     "label": "The Korea Herald",
+     "url": "https://www.koreaherald.com/article/10948880"
+    }
+   ]
+  },
+  {
+   "id": "cb-82",
+   "artist": "Ryosuke Yamada × JEONGHAN（SEVENTEEN）",
+   "title": "合作数字单曲《Afterglow》",
+   "sortKey": "2026-12-14T00:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "COLLAB",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "发行日期",
+     "value": "2026-12-14（日本）",
+     "note": "具体时刻待公布"
+    },
+    {
+     "label": "类型",
+     "value": "合作数字单曲（日本发行）"
+    },
+    {
+     "label": "状态",
+     "value": "已官宣"
+    }
+   ],
+   "note": "Hey! Say! JUMP 山田凉介与 SEVENTEEN 净汉的合作曲，由 Storm Labels 发行。",
+   "search": "Ryosuke Yamada JEONGHAN Afterglow 山田涼介 정한",
+   "sources": [
+    {
+     "label": "Storm Labels 官方公告",
+     "url": "https://web.storm-labels.co.jp/s/st/news/detail/14667"
+    },
+    {
+     "label": "音楽ナタリー",
+     "url": "https://natalie.mu/music/news/699294"
+    }
+   ]
+  },
+  {
    "id": "cb-75",
    "artist": "UNB（유엔비）",
    "title": "粉丝歌数字单曲《Flower in the Snow》",
@@ -68,7 +382,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -92,7 +406,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行"
     }
    ],
    "note": "KBS《偶像重启计划 The Unit》出身的组合，时隔 7 年重聚；本次 6 人参加（服兵役的 Jun、Pil-dok、Chan 不参加）。属于制作人 San Yoon 的合作企划，不是正式专辑。",
@@ -344,7 +658,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -368,7 +682,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行"
     }
    ],
    "note": "手语偶像团体，用歌声和手语重新演绎 g.o.d 经典曲。",
@@ -388,7 +702,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -412,7 +726,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行（MV 已公开）"
     }
    ],
    "note": "11/15 MMA 2026 首次公开的虚拟偶像 × 真人男团合作曲。",
@@ -429,6 +743,10 @@
     {
      "label": "The Korea Herald",
      "url": "https://www.koreaherald.com/article/10939050"
+    },
+    {
+     "label": "allkpop（发行当天）",
+     "url": "https://www.allkpop.com/article/2026/11/riize-and-plave-drop-first-collaboration-single-lowkey-with-cross-dimension-music-video"
     }
    ]
   },
@@ -485,7 +803,7 @@
    "group": "girl",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -508,7 +826,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行"
     }
    ],
    "search": "KIIRAS 키라스 OVER U",
@@ -516,6 +834,10 @@
     {
      "label": "allkpop",
      "url": "https://www.allkpop.com/article/2026/11/kiiras-confirm-comeback-with-new-digital-single-over-u-on-november-26"
+    },
+    {
+     "label": "allkpop（回归当天）",
+     "url": "https://www.allkpop.com/article/2026/11/kiiras-return-with-second-digital-single-over-u-and-a-cheerleading-concept"
     }
    ]
   },
@@ -708,7 +1030,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -731,7 +1053,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行"
     }
    ],
    "search": "Shin Yong-jae 신용재 GRAVITY 申容在",
@@ -749,7 +1071,7 @@
    "group": "girl",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -772,7 +1094,7 @@
     },
     {
      "label": "状态",
-     "value": "预购中"
+     "value": "已发行（主打 MV 已公开）"
     }
    ],
    "note": "近 5 年来首张正规专辑，主打同名曲《Unspecial》。",
@@ -789,6 +1111,10 @@
     {
      "label": "Soompi",
      "url": "https://www.soompi.com/article/1885057wpp/watch-girls-generations-taeyeon-announces-comeback-date-with-teaser-for-unspecial"
+    },
+    {
+     "label": "UPI（发行当天）",
+     "url": "https://www.upi.com/Entertainment_News/Music/2026/11/30/korea-taeyeon-unspecial-album-video/8991796051220/"
     }
    ],
    "id": "cb-52"
@@ -1119,7 +1445,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -1142,7 +1468,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行"
     }
    ],
    "note": "2027 年 5 月 16 日在西雅图 Lumen Field 开启世界巡演（见巡演页）。",
@@ -1151,6 +1477,10 @@
     {
      "label": "allkpop 11 月发行汇总",
      "url": "https://www.allkpop.com/article/2026/11/november-2026-releases-by-k-pop-artists-to-check-out"
+    },
+    {
+     "label": "ORICON（首日 57.1 万张，日榜第 1）",
+     "url": "https://www.oricon.co.jp/news/2495189/full/"
     }
    ],
    "id": "cb-60"
@@ -1248,7 +1578,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -1271,7 +1601,7 @@
     },
     {
      "label": "状态",
-     "value": "待发行"
+     "value": "已发行"
     }
    ],
    "note": "乐队时隔约六年的正规专辑。",
@@ -1280,6 +1610,10 @@
     {
      "label": "allkpop 报道",
      "url": "https://www.allkpop.com/article/2026/11/hyukoh-announce-first-full-album-in-six-years-33-arriving-november-25"
+    },
+    {
+     "label": "Yonhap（韩文，发行当天）",
+     "url": "https://www.yna.co.kr/view/AKR20261125096500005"
     }
    ],
    "id": "cb-47"
@@ -1892,6 +2226,11 @@
     {
      "label": "状态",
      "value": "已发行"
+    },
+    {
+     "label": "主打曲",
+     "value": "《BABY ANGEL》",
+     "note": "11/27 音乐银行起打歌"
     }
    ],
    "note": "自 2024 年 6 月 EP《NA》以来首次 solo 发行。",

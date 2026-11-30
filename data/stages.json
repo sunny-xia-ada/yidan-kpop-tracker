@@ -1,12 +1,265 @@
 {
- "lastUpdated": "2026-11-23",
+ "lastUpdated": "2026-11-30",
  "sections": [
   {
    "id": "month",
    "title": "过去一个月的舞台",
-   "range": "2026-10-23 – 11-23",
-   "note": "说明：窗口为 2026-10-23 至 2026-11-23。只收录能核验到电视台官方 YouTube 完整舞台（或已标明的获奖 / 安可片段）的场次。M Countdown 已于 10/22 收官至 2027 年；10/27 The Show 停播；11/18 Show Champion 为回放特辑，没有新舞台。11/23 起补收 Arirang TV 新打歌节目 SHOW K-POP（每周一播出，官方频道「SHOW K-POP (쇼케이팝)」）。ATEEZ《Drip》只核实到音乐银行 10/30、音中 10/31、人气歌谣 11/01，未见 M Countdown / Show Champion / The Show 舞台。",
+   "range": "2026-10-30 – 11-30",
+   "note": "说明：窗口为 2026-10-30 至 2026-11-30。只收录能核验到电视台官方 YouTube 完整舞台（或已标明的获奖 / 安可片段）的场次。M Countdown 已于 10/22 收官至 2027 年；11/24 The Show 无播出；11/18、11/25 Show Champion 均为回放特辑，没有新舞台（11/25 一位为 TXT《Angel Bite》）。Arirang TV SHOW K-POP 每周一播出（官方频道「SHOW K-POP (쇼케이팝)」）。11/29 人气歌谣一位为 AI 企划 MEOMURU，这次没有核实到其官方完整舞台链接，因此未单列。",
    "items": [
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-11-30",
+     "title": "izna《IWALY (Remain in Love)》（사랑으로 남길）",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 7 期舞台。该期一位为 TXT《Angel Bite》（7,349 分，另一候选 A2O LITE《NEON》），TXT 本期未登台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=2Rk_9NKwqzY"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-11-30",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 7 期舞台；回归周也上了音乐银行 11/27、音中 11/28、人气歌谣 11/29。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=K5avLB6ubHE"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "TXT《Angel Bite》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台；该期一位候选为 TXT、ILLIT《You're Under Arrest》与 AI 企划 MEOMURU，最终 MEOMURU 以 4,997 分拿下首个一位。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=WdfGrwyNtCY"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "NAYEON（TWICE）《BABY ANGEL》",
+     "basisLabel": null,
+     "note": "回归首周人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=w7ue0frR3KM"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": null,
+     "note": "《THE SIN : PARALLEL WORLD》首周人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=cktK3HZCCPw"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "izna《IWALY (Remain in Love)》",
+     "basisLabel": null,
+     "note": "出道 2 周年特别单曲首周人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=k9VDDgjgFlY"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "回归首周人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=aomDCGBPooQ"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "LNGSHOT《Beep Beep》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台（同场另有《Masterpiece》）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=heDrwTnv9p0"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-11-29",
+     "title": "UNCHILD《빛 (TRICKY GRLS)》",
+     "basisLabel": null,
+     "note": "续打曲人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=wuX21CeWONQ"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "TXT《Angel Bite》",
+     "basisLabel": null,
+     "note": "第三冠（9,154 分），候选为 RESCENE《With》、A2O LITE《NEON》。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=PSVJJGaoAY0"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "NAYEON（TWICE）《BABY ANGEL》",
+     "basisLabel": null,
+     "note": "回归首周音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=oYcUB6b8ifc"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": null,
+     "note": "首周音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=QVXLC16CSso"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "izna《IWALY (Remain in Love)》",
+     "basisLabel": null,
+     "note": "首周音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=PE7YL_rDoRA"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "回归首周音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=XG0LWwYmZoo"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "UNCHILD《빛 (TRICKY GRLS)》",
+     "basisLabel": null,
+     "note": "续打曲音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=lW9gCi-gyYc"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "LNGSHOT《Beep Beep》",
+     "basisLabel": null,
+     "note": "音中舞台（同场另有《Masterpiece》）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=uugZxljI4cg"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "TXT《Angel Bite》",
+     "basisLabel": null,
+     "note": "第二冠（9,898 分），一位候选是 NAYEON《BABY ANGEL》。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=sY2OUo0raDM"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "NAYEON（TWICE）《BABY ANGEL》",
+     "basisLabel": null,
+     "note": "回归后首个打歌舞台（KBS WORLD 标注 COMEBACK），该场一位候选。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=5-9ZsGnN2HQ"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": null,
+     "note": "《THE SIN : PARALLEL WORLD》首个打歌舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=QKKoZbo7GDw"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "izna《IWALY (Remain in Love)》",
+     "basisLabel": null,
+     "note": "特别单曲首个打歌舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=X6QGer1u2M0"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "回归后首个打歌舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=AXTWYYZHJPA"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "HEART OF WOMAN《Melt》",
+     "basisLabel": null,
+     "note": "音乐银行舞台；本周也上了音中 11/28、人气歌谣 11/29。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=-ZMaeI1GEEc"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-11-27",
+     "title": "LNGSHOT《Beep Beep》",
+     "basisLabel": null,
+     "note": "音乐银行舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=flHkRY6V2Z4"
+     }
+    },
     {
      "program": "SHOW K-POP",
      "date": "2026-11-23",
@@ -567,103 +820,26 @@
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=pUp3VT8koiM"
      }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-10-25",
-     "title": "A2O LITE《NEON》",
-     "basisLabel": null,
-     "note": "第四冠（6,060 分）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=FqQRRLFr5QA"
-     }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-10-25",
-     "title": "IVE《Looks Can Kill》",
-     "basisLabel": null,
-     "note": "首周人气歌谣舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=8vlWbzYKZu8"
-     }
-    },
-    {
-     "program": "SHOW! MUSIC CORE",
-     "date": "2026-10-24",
-     "title": "IVE《Looks Can Kill》",
-     "basisLabel": null,
-     "note": "首周音中舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=BdsDyqgNkj8"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-23",
-     "title": "MEOVV《GO HARD》",
-     "basisLabel": null,
-     "note": "第二周舞台，完整两周宣传收官。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=TUXeTwi2KqM"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-23",
-     "title": "JxJ（SEVENTEEN Jeonghan × Joshua）《12 o'clock》",
-     "basisLabel": null,
-     "note": "首周舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=3oMikOjl0EI"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-23",
-     "title": "A2O LITE《NEON》",
-     "basisLabel": null,
-     "note": "三冠后舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=oUYySJyuHKQ"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-23",
-     "title": "NMIXX《Birthday Wish》",
-     "basisLabel": null,
-     "note": "首周舞台（《Strange Muse》是 EP 名，主打为 Birthday Wish）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=K_jRuAwEBS8"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-23",
-     "title": "IVE《Looks Can Kill》",
-     "basisLabel": null,
-     "note": "本周第二场放送舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=SYiFA6Qu0mc"
-     }
     }
    ]
   },
   {
    "id": "hot",
    "title": "过去三个月很火的舞台",
-   "range": "2026-08-23 – 11-23",
+   "range": "2026-08-30 – 11-30",
    "note": "只收有可核实热度证据的舞台，每条都注明热度依据；来不及追直播时从这里往回补。",
    "items": [
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-11-28",
+     "title": "TXT《Angel Bite》",
+     "basisLabel": "热度依据：",
+     "note": "一周四冠：Show Champion 11/25（回放特辑，6,252 分）、音乐银行 11/27（9,898 分）、音中 11/28（9,154 分）、SHOW K-POP 11/30（7,349 分，Soompi 报道）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=PSVJJGaoAY0"
+     }
+    },
     {
      "program": "SHOW! MUSIC CORE",
      "date": "2026-11-21",
@@ -860,17 +1036,6 @@
      "link": {
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=tDLaCEKDiyk"
-     }
-    },
-    {
-     "program": "M COUNTDOWN",
-     "date": "2026-08-27",
-     "title": "ENHYPEN《Bloody Paradise》",
-     "basisLabel": "热度依据：",
-     "note": "共 7 冠、五台大满贯 + M Countdown 三冠。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=Pr-4Nze0OyQ"
      }
     }
    ]
