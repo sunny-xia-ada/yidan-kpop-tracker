@@ -1,7 +1,352 @@
 {
- "lastUpdated": "2026-11-23",
- "issue": "ISSUE 06 / NOV 2026",
+ "lastUpdated": "2026-11-30",
+ "issue": "ISSUE 07 / NOV 2026",
  "looks": [
+  {
+   "id": "st-nayeon-1127",
+   "category": "stage",
+   "artist": "NAYEON（TWICE）",
+   "member": "NAYEON",
+   "title": "BABY ANGEL",
+   "where": "KBS 音乐银行 · 11/27",
+   "date": "2026-11-27",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/8M0olZprWIk/maxres2.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "NAYEON《BABY ANGEL》音乐银行直拍画面：戴起兜帽的白底黑斑点毛绒外套、湖蓝色闪片短款连体裤和红色毛绒长靴的全身造型",
+    "credit": "KBS Kpop 官方「K-Fancam」直拍画面"
+   },
+   "video": "8M0olZprWIk",
+   "breakdown": {
+    "top": "白底黑色斑点（豹纹感）毛绒连帽外套，兜帽戴在头上；里面是湖蓝色闪片短款连体裤的上身",
+    "bottom": "湖蓝色闪片连体短裤，露出大腿",
+    "shoes": "正红色长毛毛绒长靴 / 靴套，到小腿肚",
+    "accessories": "毛绒兜帽本身当头饰；其余配饰看不清",
+    "palette": "白 · 黑斑点 · 湖蓝 · 正红",
+    "brand": null
+   },
+   "swatches": [
+    "#f1eee8",
+    "#2b2b2b",
+    "#5cc3d3",
+    "#c8102e"
+   ],
+   "point": "一件毛绒兜帽外套 + 亮面短连体裤，下面用一双红色毛毛靴收尾，冬天甜辣风的重点全在“毛绒 × 闪片”的质感对比。",
+   "styles": [
+    "y2k",
+    "glam"
+   ],
+   "sources": [
+    {
+     "label": "KBS Kpop：[K-Fancam] 나연 직캠 'BABY ANGEL' @뮤직뱅크（2026-11-27）",
+     "url": "https://www.youtube.com/watch?v=8M0olZprWIk"
+    }
+   ]
+  },
+  {
+   "id": "st-nayeon-1128",
+   "category": "stage",
+   "artist": "NAYEON（TWICE）",
+   "member": "NAYEON",
+   "title": "BABY ANGEL",
+   "where": "MBC 音乐中心 · 11/28",
+   "date": "2026-11-28",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/INTOU0xYX0w/maxres1.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "NAYEON《BABY ANGEL》音乐中心直拍画面：白色单肩立体褶皱迷你连衣裙、白色花纹蕾丝连裤袜和白色尖头短靴的全身造型",
+    "credit": "MBCkpop 官方「음중직캠」直拍画面"
+   },
+   "video": "INTOU0xYX0w",
+   "breakdown": {
+    "top": "白色单肩（斜肩）连衣裙上身，整件布满立体褶皱 / 花瓣般的层叠",
+    "bottom": "同一条连衣裙的蓬松迷你裙摆",
+    "shoes": "白色尖头细跟短靴",
+    "accessories": "白色花纹蕾丝连裤袜；低扎发，耳麦",
+    "palette": "全白 · 奶白",
+    "brand": null
+   },
+   "swatches": [
+    "#fbfaf7",
+    "#ebe6dd",
+    "#d9d3c8"
+   ],
+   "point": "从裙子到连裤袜到短靴全部白色，只靠褶皱和蕾丝花纹做层次，是“天使”主题最直接的一套。",
+   "styles": [
+    "romantic"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중직캠] NAYEON – BABY ANGEL FanCam | 쇼! 음악중심（2026-11-28）",
+     "url": "https://www.youtube.com/watch?v=INTOU0xYX0w"
+    }
+   ]
+  },
+  {
+   "id": "st-jungeun-1128",
+   "category": "stage",
+   "artist": "izna",
+   "member": "CHOI JUNG EUN（崔晶恩）",
+   "title": "IWALY (Remain in Love)（사랑으로 남길）",
+   "where": "MBC 音乐中心 · 11/28",
+   "date": "2026-11-28",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/2r1hOnSox58/maxres1.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "izna 崔晶恩《IWALY》音乐中心直拍画面：灰白条纹宽松连帽卫衣、浅卡其短裤、白蓝拼色及膝长袜和藏青白高帮运动鞋，坐在长凳上的全身造型",
+    "credit": "MBCkpop 官方「음중직캠」直拍画面"
+   },
+   "video": "2r1hOnSox58",
+   "breakdown": {
+    "top": "灰白条纹宽松连帽套头卫衣，白色抽绳，下摆露出一截浅蓝衬衫",
+    "bottom": "浅卡其色短裤（坐下时露出黑色打底短裤）",
+    "shoes": "藏青 × 白色高帮坡跟运动鞋",
+    "accessories": "白色与雾蓝拼色的及膝长袜 / 腿套；耳麦",
+    "palette": "灰 · 白 · 雾蓝 · 藏青",
+    "brand": null
+   },
+   "swatches": [
+    "#8f9196",
+    "#f2f1ee",
+    "#a9bfd6",
+    "#1f2a44"
+   ],
+   "point": "大一号的条纹连帽卫衣盖住短裤，叠一截衬衫下摆，再配拼色长袜和高帮鞋，是很好抄的“男友风”学院冬季穿法。",
+   "styles": [
+    "preppy",
+    "sporty"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중직캠] izna CHOI JUNG EUN – IWALY (사랑으로 남길) FanCam | 쇼! 음악중심（2026-11-28）",
+     "url": "https://www.youtube.com/watch?v=2r1hOnSox58"
+    }
+   ]
+  },
+  {
+   "id": "st-jeemin-1127",
+   "category": "stage",
+   "artist": "izna",
+   "member": "BANG JEE MIN（方智敏）",
+   "title": "IWALY (Remain in Love)（사랑으로 남길）",
+   "where": "KBS 音乐银行 · 11/27",
+   "date": "2026-11-27",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/45bbkivqRYU/maxres3.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "izna 方智敏《IWALY》音乐银行直拍画面：黑色运动短背心配露肩长袖袖套、黑色百褶迷你裙和黑色堆堆腿套的全身造型",
+    "credit": "KBS Kpop 官方「K-Fancam」直拍画面"
+   },
+   "video": "45bbkivqRYU",
+   "breakdown": {
+    "top": "黑色运动短背心（露腰），外加一副露肩的黑色长袖袖套",
+    "bottom": "黑色百褶迷你裙，内搭黑色打底短裤，腰间系黑色腰带",
+    "shoes": "黑色鞋（大部分被腿套盖住）",
+    "accessories": "黑色及膝堆堆腿套；耳麦",
+    "palette": "全黑",
+    "brand": null
+   },
+   "swatches": [
+    "#111111",
+    "#2a2a2a",
+    "#d9d4cf"
+   ],
+   "point": "全黑但不闷：短背心露腰、露肩袖套和堆堆腿套把比例拉开，适合 Jazz Funk 课的辣妹酷感。",
+   "styles": [
+    "dark",
+    "sporty"
+   ],
+   "sources": [
+    {
+     "label": "KBS Kpop：[K-Fancam] 이즈나 방지민 직캠 'IWALY (사랑으로 남길)' @뮤직뱅크（2026-11-27）",
+     "url": "https://www.youtube.com/watch?v=45bbkivqRYU"
+    }
+   ]
+  },
+  {
+   "id": "mg-wonyoung-w-slit",
+   "category": "magazine",
+   "artist": "IVE",
+   "member": "JANG WONYOUNG（张元英）",
+   "title": "W Korea 2026 Vol.12（12 月号）× Bvlgari",
+   "where": "W Korea · 2026 Vol.12 · 2026-11-24 线上公开",
+   "date": "2026-11-24",
+   "body": "full",
+   "image": {
+    "src": "https://img.wkorea.com/w/2026/11/style_6b04f054b1f2a-1120x1400.jpg",
+    "frame": "contain",
+    "width": 1120,
+    "height": 1400,
+    "alt": "IVE 张元英 W Korea 画报全身照：黑色无袖长连衣裙、黑色尖头细跟鞋，戴金色项链和手链坐在水泥地上",
+    "credit": "W Korea（官方画报图）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "黑色无袖高领口长连衣裙上身",
+    "bottom": "同一条连衣裙，长及脚踝，坐姿时裙摆侧边开衩露腿",
+    "shoes": "黑色尖头细跟高跟鞋",
+    "accessories": "金色项链、金色宽手镯与手链（来源写明：Bvlgari Tubogas 项链、手链）",
+    "palette": "黑 · 金",
+    "brand": "Bvlgari（来源写明：Tubogas 项链与手链；连衣裙品牌这张图注未写）"
+   },
+   "swatches": [
+    "#121212",
+    "#c9a24a",
+    "#d8d4cf"
+   ],
+   "point": "一条极简黑色长裙只配金色首饰和尖头细跟，干净利落，是张元英这期“光与影”主题里最好复制的晚宴公式。",
+   "styles": [
+    "minimal",
+    "dark"
+   ],
+   "sources": [
+    {
+     "label": "W Korea：\"안 하면 안 했지, 할 거면 제대로 장원영답게. 그런 생각이에요.\"（2026-11-24）",
+     "url": "https://www.wkorea.com/2026/11/24/%ec%95%88-%ed%95%98%eb%a9%b4-%ec%95%88-%ed%96%88%ec%a7%80-%ed%95%a0-%ea%b1%b0%eb%a9%b4-%ec%a0%9c%eb%8c%80%eb%a1%9c-%ec%9e%a5%ec%9b%90%ec%98%81%eb%8b%b5%ea%b2%8c-%ea%b7%b8%eb%9f%b0-%ec%83%9d/"
+    }
+   ]
+  },
+  {
+   "id": "mg-wonyoung-w-leather",
+   "category": "magazine",
+   "artist": "IVE",
+   "member": "JANG WONYOUNG（张元英）",
+   "title": "W Korea 2026 Vol.12（12 月号）× Bvlgari",
+   "where": "W Korea · 2026 Vol.12 · 2026-11-24 线上公开",
+   "date": "2026-11-24",
+   "body": "half",
+   "image": {
+    "src": "https://img.wkorea.com/w/2026/11/style_6b04f07f3420f-1120x1400.jpg",
+    "frame": "contain",
+    "width": 1120,
+    "height": 1400,
+    "alt": "IVE 张元英 W Korea 画报半身照：黑色细肩带皮革紧身连衣裙，戴玫瑰金蛇形项链和腕表，靠在白墙上",
+    "credit": "W Korea（官方画报图）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "黑色方领细肩带皮革紧身连衣裙上身",
+    "bottom": "同一条皮革连衣裙，修身铅笔裙摆到膝附近",
+    "shoes": "画面未拍到",
+    "accessories": "玫瑰金蛇形项链、蛇形腕表与手链（来源写明：Bvlgari Serpenti 系列）",
+    "palette": "黑 · 玫瑰金",
+    "brand": "Lagence（皮革连衣裙）；Bvlgari（Serpenti 珠宝与腕表）——均为来源图注写明"
+   },
+   "swatches": [
+    "#1a1716",
+    "#c08a72",
+    "#e9e6e1"
+   ],
+   "point": "皮革连衣裙选最简单的细肩带直身款，只用一组玫瑰金首饰点亮，冬天的派对裙也可以很干净。",
+   "styles": [
+    "dark",
+    "glam"
+   ],
+   "sources": [
+    {
+     "label": "W Korea：\"안 하면 안 했지, 할 거면 제대로 장원영답게. 그런 생각이에요.\"（2026-11-24）",
+     "url": "https://www.wkorea.com/2026/11/24/%ec%95%88-%ed%95%98%eb%a9%b4-%ec%95%88-%ed%96%88%ec%a7%80-%ed%95%a0-%ea%b1%b0%eb%a9%b4-%ec%a0%9c%eb%8c%80%eb%a1%9c-%ec%9e%a5%ec%9b%90%ec%98%81%eb%8b%b5%ea%b2%8c-%ea%b7%b8%eb%9f%b0-%ec%83%9d/"
+    }
+   ]
+  },
+  {
+   "id": "bg-ireneisgood-leopard-20261121",
+   "category": "blogger",
+   "artist": "Irene Kim（아이린）",
+   "member": "@ireneisgood",
+   "title": "棕色皮夹克配豹纹毛绒中长裙",
+   "where": "Harper's BAZAAR Korea 转载 · @ireneisgood · 2026-11-21（Instagram 原帖日期转载未注明）",
+   "date": "2026-11-21",
+   "body": "full",
+   "image": {
+    "src": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/11/19/42a01aea-c5db-4bdc-b7a0-d1502cacd164.jpg",
+    "frame": "contain",
+    "width": 1200,
+    "height": 1600,
+    "alt": "时尚博主 @ireneisgood 街头全身照：棕色泡泡肩皮夹克、豹纹毛绒中长裙、黑色尖头长靴和米色毛绒报童帽",
+    "credit": "Harper's BAZAAR Korea（转载 @ireneisgood）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "棕色皮夹克，肩部有褶皱泡泡袖，立领拉链款",
+    "bottom": "豹纹毛绒中长裙（来源写明：레오퍼드 패턴 퍼 미디스커트）",
+    "shoes": "黑色压纹尖头长筒靴",
+    "accessories": "米色毛绒报童帽 / 贝雷帽",
+    "palette": "棕 · 豹纹棕 · 黑 · 米色",
+    "brand": null
+   },
+   "swatches": [
+    "#5a3e2b",
+    "#8a6037",
+    "#141414",
+    "#d8c3a0"
+   ],
+   "point": "豹纹只放在裙子上，上身用同色系棕皮夹克压住，再加一顶毛绒帽，复古又不夸张。",
+   "styles": [
+    "romantic"
+   ],
+   "sources": [
+    {
+     "label": "Harper's BAZAAR Korea：조이부터 레이까지, 요즘 셀럽들이 호피무늬에 빠진 이유（2026-11-21，图注 @ireneisgood）",
+     "url": "https://www.harpersbazaar.co.kr/article/1913335"
+    }
+   ]
+  },
+  {
+   "id": "bg-goxnniee-cardigan-20261106",
+   "category": "blogger",
+   "artist": "김고은 Kim Goeun（时尚博主，非演员金高银）",
+   "member": "@goxnniee",
+   "title": "露肩条纹浅蓝开衫",
+   "where": "Harper's BAZAAR Korea 转载 · @goxnniee · 2026-11-06（Instagram 原帖日期转载未注明）",
+   "date": "2026-11-06",
+   "body": "half",
+   "image": {
+    "src": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/11/05/0cb3b918-3830-4c11-92d8-6888b5ee3b2b.jpg",
+    "frame": "contain",
+    "width": 1200,
+    "height": 1600,
+    "alt": "时尚博主 @goxnniee 坐在餐桌前的半身照：浅蓝底深棕条纹的露肩 V 领开衫，里面是细肩带内搭",
+    "credit": "Harper's BAZAAR Korea（转载 @goxnniee）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "浅蓝底深棕条纹 V 领针织开衫，穿成一边露肩；里面是细肩带内搭（来源写明两件为同套）",
+    "bottom": "画面未露出（坐姿只拍到上半身）",
+    "shoes": "画面未露出",
+    "accessories": "—（画面中未见明显配饰）",
+    "palette": "浅蓝 · 深棕",
+    "brand": null
+   },
+   "swatches": [
+    "#b9cde3",
+    "#4a3030",
+    "#f1ece4"
+   ],
+   "point": "把普通条纹开衫往一边肩膀拉下来，露出细肩带，冬天室内单穿就有轻松的约会感。",
+   "styles": [
+    "romantic",
+    "preppy"
+   ],
+   "sources": [
+    {
+     "label": "Harper's BAZAAR Korea：코트 안에 뭐 입지? 장원영, 슬기가 알려주는 겨울 카디건 스타일링（2026-11-06，图注 @goxnniee）",
+     "url": "https://www.harpersbazaar.co.kr/article/1912609"
+    }
+   ]
+  },
   {
    "id": "st-yeeun-1123",
    "category": "stage",
@@ -1029,258 +1374,6 @@
    ]
   },
   {
-   "id": "mg-minnie-black",
-   "category": "magazine",
-   "artist": "i-dle",
-   "member": "MINNIE",
-   "title": "COSMOPOLITAN Korea × Wilson 画报",
-   "where": "COSMOPOLITAN Korea · 2026-11-02 线上画报",
-   "date": "2026-11-02",
-   "body": "full",
-   "image": {
-    "src": "https://www.cosmopolitan.co.kr/resources/online/online_image/2026/10/30/ef4eb96d-d41e-43e4-9185-038b58775167.jpg",
-    "frame": "contain",
-    "width": 1200,
-    "height": 1600,
-    "alt": "i-dle MINNIE 黑色短款羽绒服配黑色短裤和黑丝袜，手拿橙色网球拍，全身照",
-    "credit": "COSMOPOLITAN Korea"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "黑色轻量短款羽绒服 + 深紫色短款 T 恤",
-    "bottom": "黑色绗缝短裤 + 黑色丝袜",
-    "shoes": "黑色平底运动鞋",
-    "accessories": "橙色网球拍",
-    "palette": "黑 · 深紫 · 橙色点缀",
-    "brand": "Wilson（来源写明：羽绒服、短款 T 恤、绗缝短裤、平底运动鞋、球拍均为 Wilson）"
-   },
-   "swatches": [
-    "#121114",
-    "#3b2f4a",
-    "#e8622c"
-   ],
-   "point": "短羽绒服配短裤 + 黑丝袜，下半身露出腿型，上半身保暖，冬天也能穿出运动感。",
-   "styles": [
-    "sporty",
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "COSMOPOLITAN Korea：민니, 테니스칠 때 뭐 입어?（2026-11-02）",
-     "url": "https://www.cosmopolitan.co.kr/article/1912343"
-    }
-   ]
-  },
-  {
-   "id": "mg-minnie-white",
-   "category": "magazine",
-   "artist": "i-dle",
-   "member": "MINNIE",
-   "title": "COSMOPOLITAN Korea × Wilson 画报",
-   "where": "COSMOPOLITAN Korea · 2026-11-02 线上画报",
-   "date": "2026-11-02",
-   "body": "full",
-   "image": {
-    "src": "https://www.cosmopolitan.co.kr/resources/online/online_image/2026/10/30/77cfe740-db42-4ec5-b60a-b73fdb71d0f6.jpg",
-    "frame": "contain",
-    "width": 1200,
-    "height": 1600,
-    "alt": "i-dle MINNIE 白色系腰带羽绒服配白色短裙和及膝袜，提着藏青拼棕色网球包，全身照",
-    "credit": "COSMOPOLITAN Korea"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "白色腰带装饰高领羽绒服",
-    "bottom": "白色短裙",
-    "shoes": "白色及膝袜 + 浅灰色平底运动鞋",
-    "accessories": "藏青拼棕色网球包",
-    "palette": "奶白 · 藏青 · 棕",
-    "brand": "Wilson（来源写明：腰带装饰羽绒服、裙子、及膝袜、平底运动鞋、网球包均为 Wilson）"
-   },
-   "swatches": [
-    "#f1ede4",
-    "#2c3354",
-    "#b86a33"
-   ],
-   "point": "羽绒服用腰带收腰，长袜接住短裙，蓬松外套也不显臃肿。",
-   "styles": [
-    "sporty",
-    "preppy"
-   ],
-   "sources": [
-    {
-     "label": "COSMOPOLITAN Korea：민니, 테니스칠 때 뭐 입어?（2026-11-02）",
-     "url": "https://www.cosmopolitan.co.kr/article/1912343"
-    }
-   ]
-  },
-  {
-   "id": "st-wonhee-1107",
-   "category": "stage",
-   "artist": "ILLIT",
-   "member": "WONHEE",
-   "title": "체포하겠어 (You're Under Arrest)",
-   "where": "MBC 音乐中心 · 11/07",
-   "date": "2026-11-07",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/79eFsTF2ETQ/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "ILLIT WONHEE《체포하겠어 (You're Under Arrest)》MBC 音乐中心 直拍画面，全身造型",
-    "credit": "MBCkpop 官方直拍画面"
-   },
-   "video": "79eFsTF2ETQ",
-   "breakdown": {
-    "top": "敞开的黑色短袖衬衫外套 + 白色背心",
-    "bottom": "黑色高腰喇叭裤，系腰带",
-    "shoes": "黑色尖头鞋",
-    "accessories": "银色长项链、黑色露指手套",
-    "palette": "黑 · 白 · 银",
-    "brand": null
-   },
-   "swatches": [
-    "#151418",
-    "#f5f5f5",
-    "#b9bcc4"
-   ],
-   "point": "警徽概念：黑白对比 + 喇叭裤拉长腿部线条。",
-   "styles": [
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "MBCkpop：WONHEE 直拍（MBC 音乐中心 2026-11-07）",
-     "url": "https://www.youtube.com/watch?v=79eFsTF2ETQ"
-    }
-   ]
-  },
-  {
-   "id": "st-minju-1107",
-   "category": "stage",
-   "artist": "ILLIT",
-   "member": "MINJU",
-   "title": "체포하겠어 (You're Under Arrest)",
-   "where": "MBC 音乐中心 · 11/07",
-   "date": "2026-11-07",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/IKxSyyICCI8/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "ILLIT MINJU《체포하겠어 (You're Under Arrest)》MBC 音乐中心 直拍画面，全身造型",
-    "credit": "MBCkpop 官方直拍画面"
-   },
-   "video": "IKxSyyICCI8",
-   "breakdown": {
-    "top": "黑色短袖衬衫外套 + 白色短款上衣",
-    "bottom": "黑色喇叭裤，银扣黑腰带",
-    "shoes": "黑色鞋",
-    "accessories": "黑色手套",
-    "palette": "黑 · 白 · 银",
-    "brand": null
-   },
-   "swatches": [
-    "#141317",
-    "#f3f3f3",
-    "#a9adb5"
-   ],
-   "point": "露一截腰的白色短上衣是全身唯一亮色，腰带把视线收在腰上。",
-   "styles": [
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "MBCkpop：MINJU 直拍（MBC 音乐中心 2026-11-07）",
-     "url": "https://www.youtube.com/watch?v=IKxSyyICCI8"
-    }
-   ]
-  },
-  {
-   "id": "st-woni-1106",
-   "category": "stage",
-   "artist": "RESCENE",
-   "member": "WONI",
-   "title": "With",
-   "where": "KBS 音乐银行 · 11/06",
-   "date": "2026-11-06",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/83Dl7MHQJqc/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "RESCENE WONI《With》KBS 音乐银行 直拍画面，全身造型",
-    "credit": "KBS Kpop 官方直拍画面"
-   },
-   "video": "83Dl7MHQJqc",
-   "breakdown": {
-    "top": "白色荷叶边层叠连衣裙（上半身）",
-    "bottom": "同一条连衣裙的层叠裙摆",
-    "shoes": "象牙白长靴",
-    "accessories": "白色袖套",
-    "palette": "全白 · 象牙白",
-    "brand": null
-   },
-   "swatches": [
-    "#fbfaf7",
-    "#efe9dc"
-   ],
-   "point": "全白但用荷叶边层次和袖套做出变化，靴子同色系拉长比例。",
-   "styles": [
-    "romantic"
-   ],
-   "sources": [
-    {
-     "label": "KBS Kpop：WONI 直拍（KBS 音乐银行 2026-11-06）",
-     "url": "https://www.youtube.com/watch?v=83Dl7MHQJqc"
-    }
-   ]
-  },
-  {
-   "id": "st-minami-1106",
-   "category": "stage",
-   "artist": "RESCENE",
-   "member": "MINAMI",
-   "title": "With",
-   "where": "KBS 音乐银行 · 11/06",
-   "date": "2026-11-06",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/9MI_8MSwHKY/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "RESCENE MINAMI《With》KBS 音乐银行 直拍画面，全身造型",
-    "credit": "KBS Kpop 官方直拍画面"
-   },
-   "video": "9MI_8MSwHKY",
-   "breakdown": {
-    "top": "白色短款上衣",
-    "bottom": "白色抽褶不对称层叠半裙",
-    "shoes": "象牙白短靴",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "全白 · 象牙白",
-    "brand": null
-   },
-   "swatches": [
-    "#fbfaf7",
-    "#eee8da"
-   ],
-   "point": "同队白色系里靠不对称裙摆做区别，短上衣露腰显比例。",
-   "styles": [
-    "romantic"
-   ],
-   "sources": [
-    {
-     "label": "KBS Kpop：MINAMI 直拍（KBS 音乐银行 2026-11-06）",
-     "url": "https://www.youtube.com/watch?v=9MI_8MSwHKY"
-    }
-   ]
-  },
-  {
    "id": "st-may-with-1107",
    "category": "stage",
    "artist": "RESCENE",
@@ -1525,90 +1618,6 @@
     {
      "label": "SBSKPOP ZOOM：KUMI 直拍（SBS 人气歌谣 2026-11-08）",
      "url": "https://www.youtube.com/watch?v=s0dl7KEJY9k"
-    }
-   ]
-  },
-  {
-   "id": "mg-anna-red",
-   "category": "magazine",
-   "artist": "MEOVV",
-   "member": "ANNA",
-   "title": "Harper's BAZAAR Korea 巴黎画报",
-   "where": "Harper's BAZAAR Korea · 2026-10-29 线上画报",
-   "date": "2026-10-29",
-   "body": "full",
-   "image": {
-    "src": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/10/23/8505c970-0b95-461f-8af7-26f1ee998770.jpg",
-    "frame": "contain",
-    "width": 1200,
-    "height": 1500,
-    "alt": "MEOVV ANNA 在巴黎街头，一身红色荷叶边上衣和阔腿裤，手拿黑色手提包，全身照",
-    "credit": "Harper's BAZAAR Korea"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "红色荷叶边露肩上衣",
-    "bottom": "红色蓬松阔腿裤（同色）",
-    "shoes": "红粉色系带高跟鞋",
-    "accessories": "黑色 Paddington 手提包（来源：'스몰 패딩턴' 톱 핸들 백）",
-    "palette": "全红 + 黑色包",
-    "brand": "Chloé（来源写明：上衣、裤、包、丝袜、系带高跟鞋均为 Chloé）"
-   },
-   "swatches": [
-    "#d7262e",
-    "#121114"
-   ],
-   "point": "上下同色红色套装，只用一只黑色包做重点。",
-   "styles": [
-    "romantic",
-    "glam"
-   ],
-   "sources": [
-    {
-     "label": "Harper's BAZAAR Korea：파리에서 만난 미야오 안나（2026-10-29）",
-     "url": "https://www.harpersbazaar.co.kr/article/1911873"
-    }
-   ]
-  },
-  {
-   "id": "mg-anna-eiffel",
-   "category": "magazine",
-   "artist": "MEOVV",
-   "member": "ANNA",
-   "title": "Harper's BAZAAR Korea 巴黎画报",
-   "where": "Harper's BAZAAR Korea · 2026-10-29 线上画报",
-   "date": "2026-10-29",
-   "body": "full",
-   "image": {
-    "src": "https://www.harpersbazaar.co.kr/resources/online/online_image/2026/10/23/dc7c2f45-fe3c-41c2-90a3-b2b267e07cf3.jpg",
-    "frame": "contain",
-    "width": 1200,
-    "height": 1500,
-    "alt": "MEOVV ANNA 在埃菲尔铁塔前，绿色斗篷式外套配荷叶边衬衫和条纹层叠长裙，全身照",
-    "credit": "Harper's BAZAAR Korea"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "浅绿色斗篷细节外套 + 白色荷叶边衬衫",
-    "bottom": "粉绿条纹层叠长裙",
-    "shoes": "靴子（来源写明；画面中只露出一点）",
-    "accessories": "流苏耳坠、戒指、Paddington 托特包（来源：트위드 & 그레인드 패딩턴）",
-    "palette": "浅绿 · 粉 · 白",
-    "brand": "Chloé（来源写明：外套、衬衫、半裙、耳环、戒指、包、靴子均为 Chloé）"
-   },
-   "swatches": [
-    "#a9c3a0",
-    "#d77fa0",
-    "#f4f1ec"
-   ],
-   "point": "正式外套 + 飘逸长裙，波西米亚风也能穿得利落。",
-   "styles": [
-    "romantic"
-   ],
-   "sources": [
-    {
-     "label": "Harper's BAZAAR Korea：파리에서 만난 미야오 안나（2026-10-29）",
-     "url": "https://www.harpersbazaar.co.kr/article/1911873"
     }
    ]
   },
