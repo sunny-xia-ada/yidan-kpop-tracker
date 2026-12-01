@@ -139,6 +139,78 @@
    ]
   },
   {
+   "id": "forestella-20270123",
+   "artist": "Forestella（포레스텔라）",
+   "title": "NORTH AMERICA TOUR 2027 〈BEYOND : ACROSS THE HORIZON〉 · 西雅图站",
+   "tag": "BEYOND",
+   "status": {
+    "text": "官方在售",
+    "ok": true
+   },
+   "verified": true,
+   "start": "2027-01-23T19:00",
+   "doors": "18:00",
+   "durationMinutes": 180,
+   "venue": {
+    "name": "Benaroya Hall（S. Mark Taper Foundation Auditorium）",
+    "address": "200 University St, Seattle, WA 98101"
+   },
+   "ticketUrl": "https://benaroyahall.org/pdps/benaroyahall/bh-calendar/2026-2027/27-forestella-beyond-across-horizon/",
+   "rows": [
+    {
+     "label": "演出形式",
+     "value": "韩国跨界美声四重唱（crossover vocal group）",
+     "note": "不是偶像团体巡演；按一丹要求收入西雅图演出列表。官方场次页称其为 Korean crossover quartet。"
+    },
+    {
+     "label": "官方面价",
+     "value": "$120 起（普通票）",
+     "note": "Benaroya Hall 官方购票页座位图 2026-11-30：普通票 $120–$300（Orchestra / Second Tier / Third Tier 等）；ADA 座位可见 $80。官方场次页另写 Tickets from $87，与座位图不完全一致。网上购票另加场馆维护费与 15% 手续费（现场购票免手续费）。"
+    },
+    {
+     "label": "转售起售价",
+     "value": "约 $151 起",
+     "note": "转售价（非官方面价），Eventworld 2026-11-30 快照（viagogo 最低 $151）。StubHub / Vivid Seats / TixScape 当日未能打开核对。"
+    }
+   ],
+   "onsale": {
+    "status": "on_sale",
+    "note": "公开发售已于 11/3（周二）10:00 PT 开始，Benaroya Hall 官方场次页现可购票（시애틀코리안데일리报道，援引经纪公司 Beat Interactive）。艺人官方 X 10/22 帖已公布票务网站 benaroyahall.org，当时写开票日程稍后通知。未见可核实的预售时间，因此不设预售提醒。",
+    "general": {
+     "label": "公开发售 · Benaroya Hall 官方票务页",
+     "start": "2026-11-03T10:00",
+     "url": "https://benaroyahall.org/pdps/benaroyahall/bh-calendar/2026-2027/27-forestella-beyond-across-horizon/"
+    }
+   },
+   "search": "Forestella 포레스텔라 BEYOND ACROSS THE HORIZON Benaroya Hall Seattle January 23 2027 tickets",
+   "sources": [
+    {
+     "label": "Benaroya Hall 官方场次页",
+     "url": "https://benaroyahall.org/pdps/benaroyahall/bh-calendar/2026-2027/27-forestella-beyond-across-horizon/"
+    },
+    {
+     "label": "Benaroya Hall 官方购票页",
+     "url": "https://benaroyahall.org/buy?performanceNumber=29437"
+    },
+    {
+     "label": "Forestella 官方 X（场馆、开演时间与票务链接，2026-10-22）",
+     "url": "https://x.com/official_fore/status/2113465437866676444"
+    },
+    {
+     "label": "Forestella 官方 X（巡演日程，2026-10-15）",
+     "url": "https://x.com/official_fore/status/2110566347851567451"
+    },
+    {
+     "label": "시애틀코리안데일리（开票时间，援引 Beat Interactive）",
+     "url": "https://www.seattlekdaily.com/news/articleView.html?idxno=23216"
+    },
+    {
+     "label": "Eventworld 转售页（2026-11-30 快照）",
+     "url": "https://www.eventworld.com/forestella-seattle-tickets-01-23-2027/event/603537"
+    }
+   ]
+  },
+  {
    "id": "hyukoh-20270331",
    "artist": "HYUKOH",
    "title": "HYUKOH 北美巡演 · 西雅图站",
