@@ -1,12 +1,386 @@
 {
- "lastUpdated": "2026-11-30",
+ "lastUpdated": "2026-12-07",
  "sections": [
   {
    "id": "month",
    "title": "过去一个月的舞台",
-   "range": "2026-10-30 – 11-30",
-   "note": "说明：窗口为 2026-10-30 至 2026-11-30。只收录能核验到电视台官方 YouTube 完整舞台（或已标明的获奖 / 安可片段）的场次。M Countdown 已于 10/22 收官至 2027 年；11/24 The Show 无播出；11/18、11/25 Show Champion 均为回放特辑，没有新舞台（11/25 一位为 TXT《Angel Bite》）。Arirang TV SHOW K-POP 每周一播出（官方频道「SHOW K-POP (쇼케이팝)」）。11/29 人气歌谣一位为 AI 企划 MEOMURU，这次没有核实到其官方完整舞台链接，因此未单列。",
+   "range": "2026-11-07 – 12-07",
+   "note": "说明：窗口为 2026-11-07 至 2026-12-07，男团女团都收。只收录能核验到电视台官方 YouTube 完整舞台（或已标明的获奖 / 安可片段）的场次。M Countdown 已于 10/22 收官至 2027 年；12/1 The Show 官方频道未见新舞台上传，故未收；12/2 Show Champion 一位为 BIGBANG《GiiiRIP》（该曲首冠），官方频道未见 BIGBANG 舞台，故未单列。Arirang TV SHOW K-POP 每周一播出；12/7 第 8 期一位暂未查到可靠报道。",
    "items": [
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-07",
+     "title": "ONF《White》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 8 期舞台（官方频道「SHOW K-POP (쇼케이팝)」）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=i6DPVyUgajc"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-07",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 8 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=ir_k-ZVVHYY"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-07",
+     "title": "1VERSE《IN N OUT》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 8 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=pscvSjXGfr0"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-07",
+     "title": "Keyveatz《HAH!》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 8 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=r7i_Dw0cpcg"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-07",
+     "title": "Big Ocean《Make a wish》（촛불하나）",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 8 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=arj0xxTBVW4"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "ILLIT《You're Under Arrest》（체포하겠어）",
+     "basisLabel": null,
+     "note": "该曲第 6 个一位（6,552 分），候选为 BESTie《Love Options》与 MEOMURU。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=DAnG5z84bK4"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "ILLIT《You're Under Arrest》一位安可",
+     "basisLabel": null,
+     "note": "人气歌谣一位安可直拍（不是完整舞台）。",
+     "link": {
+      "label": "看安可",
+      "url": "https://www.youtube.com/watch?v=sv_4nX_cs04"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=NXbCdbR1RLk"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "EXO-KASE《Waking Up The City》",
+     "basisLabel": null,
+     "note": "回归首周人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=_uXiSnie4Cc"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "ONF《White》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=6IA9W3JziZE"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=FZTT7vEjExw"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "AMPERS&ONE《King's Way》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=vq8RbnIU-CE"
+     }
+    },
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "KEYVITUP《NAGARI》",
+     "basisLabel": null,
+     "note": "人气歌谣舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=-MZVjHvJH9o"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "ILLIT《You're Under Arrest》（체포하겠어）",
+     "basisLabel": null,
+     "note": "该曲第 5 个一位（7,733 分），候选为 RESCENE《With》、A2O LITE《NEON》。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=Kjw8Mggqyoc"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=uo_fc-Fb1o0"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "EXO-KASE《Waking Up The City》",
+     "basisLabel": null,
+     "note": "回归首周音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=_5mAuqXM_Pw"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "ONF《White》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=pdxDiw8p7eU"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "MARK（NCT）《“What’s your dream”, “Don’t have one”》",
+     "basisLabel": null,
+     "note": "正规专辑《WINDMILL》主打曲回归舞台；同场另有先行曲《Happiest》（9l6fPNL_0OE）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=x9R2dnYY24A"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=M9Wwr0V3uf0"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "AMPERS&ONE《King's Way》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=oPyueQRjoHc"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-05",
+     "title": "Keyveatz《HAH!》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=U0Jw2leQb3w"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": null,
+     "note": "该曲首个音乐银行一位（11,414 分），对手 ILLIT。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=1Ym2ZWYdpuA"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "EXO-KASE《Waking Up The City》",
+     "basisLabel": null,
+     "note": "首张迷你专辑回归首个打歌舞台（KBS WORLD 标注 COMEBACK）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=DGUa7Z_6DkE"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "ONF《White》",
+     "basisLabel": null,
+     "note": "冬季翻唱特别专辑首个打歌舞台（标注 COMEBACK）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=iPEKgW2Q4DM"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "ILLIT《You're Under Arrest》",
+     "basisLabel": null,
+     "note": "音乐银行舞台，该场一位候选。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=wnP27wBrSs8"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "Keyveatz《HAH!》",
+     "basisLabel": null,
+     "note": "音乐银行舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=qjLCStNhqYM"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "AMPERS&ONE《King's Way》",
+     "basisLabel": null,
+     "note": "音乐银行舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=jfStbZNp664"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "音乐银行舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=-a3bEFMvICg"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "Lee YeJi《Critical Love》",
+     "basisLabel": null,
+     "note": "音乐银行舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=ChsKvztJ0nM"
+     }
+    },
+    {
+     "program": "SHOW CHAMPION",
+     "date": "2026-12-02",
+     "title": "KIIRAS《OVER U》",
+     "basisLabel": null,
+     "note": "Show Champion EP.621 舞台（标注 COMEBACK）。该期一位为 BIGBANG《GiiiRIP》，官方频道未见其舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=6lRTIf998Uw"
+     }
+    },
+    {
+     "program": "SHOW CHAMPION",
+     "date": "2026-12-02",
+     "title": "AMPERS&ONE《King's Way》",
+     "basisLabel": null,
+     "note": "Show Champion EP.621 舞台（官方标注 COMEBACK）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=A30_05VSNfU"
+     }
+    },
+    {
+     "program": "SHOW CHAMPION",
+     "date": "2026-12-02",
+     "title": "Keyveatz《HAH!》",
+     "basisLabel": null,
+     "note": "Show Champion EP.621 舞台（官方标注 COMEBACK）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=jQ1_zj-wOWk"
+     }
+    },
+    {
+     "program": "SHOW CHAMPION",
+     "date": "2026-12-02",
+     "title": "KEYVITUP《NAGARI》",
+     "basisLabel": null,
+     "note": "Show Champion EP.621 舞台（官方标注 COMEBACK）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=PgYPtct_9UM"
+     }
+    },
+    {
+     "program": "SHOW CHAMPION",
+     "date": "2026-12-02",
+     "title": "Lee YeJi《Critical Love》",
+     "basisLabel": null,
+     "note": "Show Champion EP.621 舞台（官方标注 COMEBACK）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=byfTOB43A7Y"
+     }
+    },
     {
      "program": "SHOW K-POP",
      "date": "2026-11-30",
@@ -688,147 +1062,37 @@
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=sEfYW7-T3gc"
      }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-06",
-     "title": "ILLIT《You're Under Arrest》",
-     "basisLabel": null,
-     "note": "该曲首个一位（9,803 分）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=2w2rqmE-dL8"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-06",
-     "title": "RESCENE《With》",
-     "basisLabel": null,
-     "note": "首周舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=ECz-M-jwGzQ"
-     }
-    },
-    {
-     "program": "SHOW CHAMPION",
-     "date": "2026-11-04",
-     "title": "AND2BLE《French Kissing》",
-     "basisLabel": "注意：链接为获奖 + 安可片段，不是完整表演。",
-     "note": "第二冠（6,159 分）。",
-     "link": {
-      "label": "看获奖 + 安可片段",
-      "url": "https://www.youtube.com/watch?v=KjHicwRSkjo"
-     }
-    },
-    {
-     "program": "THE SHOW",
-     "date": "2026-11-03",
-     "title": "AND2BLE《French Kissing》",
-     "basisLabel": "注意：链接为获奖 + 安可片段，不是完整表演。",
-     "note": "该曲首个一位（11,005 分）。",
-     "link": {
-      "label": "看获奖 + 安可片段",
-      "url": "https://www.youtube.com/watch?v=FpLmlcvx3lw"
-     }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-11-01",
-     "title": "A2O LITE《NEON》",
-     "basisLabel": null,
-     "note": "第八冠（6,576 分）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=iwOZifCuwOk"
-     }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-11-01",
-     "title": "ATEEZ《Drip》",
-     "basisLabel": null,
-     "note": "先行曲宣传收官舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=kmmyim553mA"
-     }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-11-01",
-     "title": "IVE《Looks Can Kill》",
-     "basisLabel": null,
-     "note": "本周第二场放送舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=8Dwh2BGD8kU"
-     }
-    },
-    {
-     "program": "SHOW! MUSIC CORE",
-     "date": "2026-10-31",
-     "title": "ATEEZ《Drip》",
-     "basisLabel": null,
-     "note": "先行曲首周音中舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=SN5tdVtehno"
-     }
-    },
-    {
-     "program": "SHOW! MUSIC CORE",
-     "date": "2026-10-31",
-     "title": "IVE《Looks Can Kill》",
-     "basisLabel": null,
-     "note": "本周音中舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=sGi1FIXia4U"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-30",
-     "title": "NMIXX《Birthday Wish》",
-     "basisLabel": null,
-     "note": "该曲首个一位（7,775 分），组合第 24 冠。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=3Kb3dJMykP8"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-30",
-     "title": "ATEEZ《Drip》",
-     "basisLabel": null,
-     "note": "先行曲首个打歌舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=UCLLxJXHgoE"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-10-30",
-     "title": "IVE《Looks Can Kill》",
-     "basisLabel": null,
-     "note": "本周音乐银行舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=pUp3VT8koiM"
-     }
     }
    ]
   },
   {
    "id": "hot",
    "title": "过去三个月很火的舞台",
-   "range": "2026-08-30 – 11-30",
+   "range": "2026-09-07 – 12-07",
    "note": "只收有可核实热度证据的舞台，每条都注明热度依据；来不及追直播时从这里往回补。",
    "items": [
+    {
+     "program": "INKIGAYO",
+     "date": "2026-12-06",
+     "title": "ILLIT《You're Under Arrest》（체포하겠어）",
+     "basisLabel": "热度依据：",
+     "note": "共 6 个音乐节目一位：音乐银行 11/6（9,803 分）、SHOW K-POP 11/23（8,064 分）、音中 12/5（7,733 分）、人气歌谣 12/6（6,552 分）等（kpopsurgery 转 Soompi）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=DAnG5z84bK4"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "ENHYPEN《I Want You》",
+     "basisLabel": "热度依据：",
+     "note": "音乐银行一位 11,414 分（击败 ILLIT），为该曲首个音乐银行一位。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=1Ym2ZWYdpuA"
+     }
+    },
     {
      "program": "SHOW! MUSIC CORE",
      "date": "2026-11-28",
@@ -882,17 +1146,6 @@
      "link": {
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=MhOtnO78nwE"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-06",
-     "title": "ILLIT《You're Under Arrest》",
-     "basisLabel": "热度依据：",
-     "note": "该曲首个一位（9,803 分）；11/23 Arirang SHOW K-POP 再拿一位（8,064 分），该节目三冠王、该曲第 4 个音乐节目一位（Soompi）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=2w2rqmE-dL8"
      }
     },
     {
@@ -1025,17 +1278,6 @@
      "link": {
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=zySDGaOsj_g"
-     }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-09-06",
-     "title": "MONSTA X《MAGIC》",
-     "basisLabel": "热度依据：",
-     "note": "Music Bank 9/11 一位 5,045 分。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=tDLaCEKDiyk"
      }
     }
    ]

@@ -1,7 +1,225 @@
 {
- "lastUpdated": "2026-11-30",
- "issue": "ISSUE 07 / NOV 2026",
+ "lastUpdated": "2026-12-07",
+ "issue": "ISSUE 08 / DEC 2026",
  "looks": [
+  {
+   "id": "st-wonhee-1205",
+   "category": "stage",
+   "artist": "ILLIT",
+   "member": "WONHEE（元喜）",
+   "title": "You're Under Arrest（체포하겠어）",
+   "where": "MBC 音乐中心 · 12/5（ILLIT 本场拿一位）",
+   "date": "2026-12-05",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/VbwrchlK0K8/maxres2.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "ILLIT 元喜《체포하겠어》音乐中心直拍画面：黑色超长廓形大衣、酒红 V 领针织衫、白色百褶迷你裙、黑色中筒袜和棕色系带皮鞋的全身造型",
+    "credit": "MBCkpop 官方「음중직캠」直拍画面"
+   },
+   "video": "VbwrchlK0K8",
+   "breakdown": {
+    "top": "黑 / 炭灰色超长廓形大衣敞开穿，里面是酒红色 V 领针织衫叠白色 T 恤",
+    "bottom": "白色百褶迷你裙，裙腰有条纹饰边，系棕色皮带",
+    "shoes": "棕色皮质系带德比鞋",
+    "accessories": "黑色中筒袜；长款吊坠项链；耳麦",
+    "palette": "黑 · 酒红 · 白 · 棕",
+    "brand": null
+   },
+   "swatches": [
+    "#1c1c1e",
+    "#6e1f2b",
+    "#f3f1ec",
+    "#6b4429"
+   ],
+   "point": "长到小腿的大衣 + 超短百褶裙是这套的比例重点；酒红针织和棕色皮带、皮鞋同一个暖色调，学院风一下子变成冬天的“制服酷女孩”。",
+   "styles": [
+    "preppy",
+    "dark"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중직캠] ILLIT WONHEE – 체포하겠어 FanCam | 쇼! 음악중심（2026-12-05）",
+     "url": "https://www.youtube.com/watch?v=VbwrchlK0K8"
+    }
+   ]
+  },
+  {
+   "id": "st-iroha-1205",
+   "category": "stage",
+   "artist": "ILLIT",
+   "member": "IROHA（伊吕波）",
+   "title": "You're Under Arrest（체포하겠어）",
+   "where": "MBC 音乐中心 · 12/5（ILLIT 本场拿一位）",
+   "date": "2026-12-05",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/cMV93Y9NLlg/maxres2.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "ILLIT 伊吕波《체포하겠어》音乐中心直拍画面：灰色短款针织 polo 叠浅蓝衬衫露腰、深色阔腿牛仔裤和黑色皮鞋的全身造型",
+    "credit": "MBCkpop 官方「음중직캠」直拍画面"
+   },
+   "video": "cMV93Y9NLlg",
+   "breakdown": {
+    "top": "灰色短袖短款针织 polo，叠在浅蓝衬衫外面，下摆露出腰",
+    "bottom": "深色水洗阔腿牛仔裤，黑色皮带",
+    "shoes": "黑色皮鞋 / 乐福鞋",
+    "accessories": "长款吊坠项链；耳麦",
+    "palette": "灰 · 浅蓝 · 深靛蓝 · 黑",
+    "brand": null
+   },
+   "swatches": [
+    "#9a9ca0",
+    "#bcd3ea",
+    "#2b3247",
+    "#141414"
+   ],
+   "point": "短款上衣 + 宽松阔腿牛仔裤，正好是“上衣贴身短、下装宽松牛仔”的公式；衬衫领和袖口从针织里露出来，层次就有了，直接能穿去 Jazz Funk 课。",
+   "styles": [
+    "preppy",
+    "sporty"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중직캠] ILLIT IROHA – 체포하겠어 FanCam | 쇼! 음악중심（2026-12-05）",
+     "url": "https://www.youtube.com/watch?v=cMV93Y9NLlg"
+    }
+   ]
+  },
+  {
+   "id": "st-minju-1205",
+   "category": "stage",
+   "artist": "ILLIT",
+   "member": "MINJU（玟周）",
+   "title": "You're Under Arrest（체포하겠어）",
+   "where": "MBC 音乐中心 · 12/5（ILLIT 本场拿一位）",
+   "date": "2026-12-05",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/qVCORdi6Nps/maxres2.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "ILLIT 玟周《체포하겠어》音乐中心直拍画面（右侧）：藏青白红条纹短款 polo、炭灰百褶中长裙、白袜和深棕皮鞋的全身造型",
+    "credit": "MBCkpop 官方「음중직캠」直拍画面"
+   },
+   "video": "qVCORdi6Nps",
+   "breakdown": {
+    "top": "藏青 / 奶白 / 红色条纹短款针织 polo，露一点腰",
+    "bottom": "炭灰色百褶中长裙，黑色皮带",
+    "shoes": "深棕色皮鞋",
+    "accessories": "白色短袜；项链；耳麦",
+    "palette": "藏青 · 奶白 · 红 · 炭灰",
+    "brand": null
+   },
+   "swatches": [
+    "#1f2a44",
+    "#efe9dc",
+    "#a3262e",
+    "#3b3b3f"
+   ],
+   "point": "短款条纹 polo 配长过膝的百褶裙，上短下长，比迷你裙更日常；白袜 + 皮鞋把学院感收住。画面右侧是玟周。",
+   "styles": [
+    "preppy",
+    "romantic"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중직캠] ILLIT MINJU – 체포하겠어 FanCam | 쇼! 음악중심（2026-12-05）",
+     "url": "https://www.youtube.com/watch?v=qVCORdi6Nps"
+    }
+   ]
+  },
+  {
+   "id": "mg-gawon-w-croc",
+   "category": "magazine",
+   "artist": "MEOVV",
+   "member": "GAWON（佳媛）",
+   "title": "W Korea 数字封面 × STUDIO TOMBOY ‘The Black Collection’",
+   "where": "W Korea · 数字封面 · 2026-12-03 线上公开",
+   "date": "2026-12-03",
+   "body": "half",
+   "image": {
+    "src": "https://img.wkorea.com/w/2026/12/style_6b111ed676a85-1120x1400.jpg",
+    "frame": "contain",
+    "width": 1120,
+    "height": 1400,
+    "alt": "MEOVV 佳媛 W Korea 数字封面画报半身照：黑色鳄鱼压纹皮夹克敞开、黑色短款内衣式上衣露腰、黑色直筒牛仔裤",
+    "credit": "W Korea（官方画报图）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "黑色鳄鱼压纹皮夹克敞开穿，里面是黑色短款内衣式上衣，露出腰",
+    "bottom": "黑色高腰直筒牛仔裤",
+    "shoes": "画面未拍到",
+    "accessories": "—（画面中未见明显配饰）",
+    "palette": "全黑",
+    "brand": "STUDIO TOMBOY（来源写明本组画报为 ‘The Black Collection’；单品名称未逐件标注）"
+   },
+   "swatches": [
+    "#121212",
+    "#2a2a2a",
+    "#d7cfc6"
+   ],
+   "point": "压纹皮夹克 + 露腰短上衣 + 直筒牛仔，全黑但靠皮革纹理和露腰比例出效果，是 Jazz Funk 辣妹酷感最好抄的一套。",
+   "styles": [
+    "dark",
+    "minimal"
+   ],
+   "sources": [
+    {
+     "label": "W Korea：미야오 가원, 더블유 디지털 커버（2026-12-03，STUDIO TOMBOY ‘The Black Collection’）",
+     "url": "https://www.wkorea.com/2026/12/03/%eb%af%b8%ec%95%bc%ec%98%a4-%ea%b0%80%ec%9b%90-%eb%8d%94%eb%b8%94%ec%9c%a0-%eb%94%94%ec%a7%80%ed%84%b8-%ec%bb%a4%eb%b2%84/"
+    }
+   ]
+  },
+  {
+   "id": "mg-gawon-w-bomber",
+   "category": "magazine",
+   "artist": "MEOVV",
+   "member": "GAWON（佳媛）",
+   "title": "W Korea 数字封面 × STUDIO TOMBOY ‘The Black Collection’",
+   "where": "W Korea · 数字封面 · 2026-12-03 线上公开",
+   "date": "2026-12-03",
+   "body": "full",
+   "image": {
+    "src": "https://img.wkorea.com/w/2026/12/style_6b111f7e877f4-1120x1400.jpg",
+    "frame": "contain",
+    "width": 1120,
+    "height": 1400,
+    "alt": "MEOVV 佳媛 W Korea 数字封面画报全身照：黑色高领拉链短夹克、黑色宽松工装裤塞进黑色短靴，站在空旷的户外场地",
+    "credit": "W Korea（官方画报图）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "黑色高领拉链短款夹克，领口立起",
+    "bottom": "黑色宽松工装裤，裤脚塞进靴子",
+    "shoes": "黑色平底短靴",
+    "accessories": "—（画面中未见明显配饰）",
+    "palette": "全黑",
+    "brand": "STUDIO TOMBOY（来源写明本组画报为 ‘The Black Collection’；单品名称未逐件标注）"
+   },
+   "swatches": [
+    "#101010",
+    "#2b2b2b",
+    "#8d8579"
+   ],
+   "point": "短夹克 + 宽松工装裤塞进短靴，上短下宽，是 Hip-hop 课能直接穿的全黑套装。",
+   "styles": [
+    "dark",
+    "sporty"
+   ],
+   "sources": [
+    {
+     "label": "W Korea：미야오 가원, 더블유 디지털 커버（2026-12-03，STUDIO TOMBOY ‘The Black Collection’）",
+     "url": "https://www.wkorea.com/2026/12/03/%eb%af%b8%ec%95%bc%ec%98%a4-%ea%b0%80%ec%9b%90-%eb%8d%94%eb%b8%94%ec%9c%a0-%eb%94%94%ec%a7%80%ed%84%b8-%ec%bb%a4%eb%b2%84/"
+    }
+   ]
+  },
   {
    "id": "st-nayeon-1127",
    "category": "stage",
@@ -1370,337 +1588,6 @@
     {
      "label": "ALL THE K-POP：BENI 直拍（Show Champion EP.618 · 2026-11-11）",
      "url": "https://www.youtube.com/watch?v=yYAT3YS0kUg"
-    }
-   ]
-  },
-  {
-   "id": "st-may-with-1107",
-   "category": "stage",
-   "artist": "RESCENE",
-   "member": "MAY",
-   "title": "With",
-   "where": "MBC 音乐中心 · 11/07",
-   "date": "2026-11-07",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/tTNJDUym59c/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "RESCENE MAY《With》MBC 音乐中心 直拍画面，全身造型",
-    "credit": "MBCkpop 官方直拍画面"
-   },
-   "video": "tTNJDUym59c",
-   "breakdown": {
-    "top": "灰蓝荷叶领衬衫 + 藏青缎面抹胸",
-    "bottom": "藏青纱质短裙",
-    "shoes": "黑色厚底靴",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "灰蓝 · 藏青 · 黑",
-    "brand": null
-   },
-   "swatches": [
-    "#8fa3bf",
-    "#1f2a4a",
-    "#151418"
-   ],
-   "point": "衬衫外叠抹胸是今年很火的叠穿法，纱裙让藏青不显老气。",
-   "styles": [
-    "romantic"
-   ],
-   "sources": [
-    {
-     "label": "MBCkpop：MAY 直拍（MBC 音乐中心 2026-11-07）",
-     "url": "https://www.youtube.com/watch?v=tTNJDUym59c"
-    }
-   ]
-  },
-  {
-   "id": "st-may-inside-1107",
-   "category": "stage",
-   "artist": "RESCENE",
-   "member": "MAY",
-   "title": "백화요란 (Inside Out)",
-   "where": "MBC 音乐中心 · 11/07",
-   "date": "2026-11-07",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/D_HBEcwFIW8/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "RESCENE MAY《백화요란 (Inside Out)》MBC 音乐中心 直拍画面，全身造型",
-    "credit": "MBCkpop 官方直拍画面"
-   },
-   "video": "D_HBEcwFIW8",
-   "breakdown": {
-    "top": "白色抹胸上衣",
-    "bottom": "白色高腰阔腿长裤",
-    "shoes": "画面中被阔腿裤遮住",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "全白",
-    "brand": null
-   },
-   "swatches": [
-    "#fbfbf9",
-    "#ecebe6"
-   ],
-   "point": "抹胸 + 高腰阔腿裤的全白组合，露肩显得干净利落。",
-   "styles": [
-    "minimal"
-   ],
-   "sources": [
-    {
-     "label": "MBCkpop：MAY 直拍（MBC 音乐中心 2026-11-07）",
-     "url": "https://www.youtube.com/watch?v=D_HBEcwFIW8"
-    }
-   ]
-  },
-  {
-   "id": "st-liv-1107",
-   "category": "stage",
-   "artist": "RESCENE",
-   "member": "LIV",
-   "title": "With",
-   "where": "MBC 音乐中心 · 11/07",
-   "date": "2026-11-07",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/iu4e_PKz6jw/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "RESCENE LIV《With》MBC 音乐中心 直拍画面，全身造型",
-    "credit": "MBCkpop 官方直拍画面"
-   },
-   "video": "iu4e_PKz6jw",
-   "breakdown": {
-    "top": "黑色短袖紧身上衣",
-    "bottom": "黑色短裤（白色包边），腰间系一件黑色外套",
-    "shoes": "黑色厚底短靴",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "黑 · 白",
-    "brand": null
-   },
-   "swatches": [
-    "#141317",
-    "#f1f1f1"
-   ],
-   "point": "腰间系外套做出不对称下摆，短裤 + 厚底短靴很显腿长。",
-   "styles": [
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "MBCkpop：LIV 直拍（MBC 音乐中心 2026-11-07）",
-     "url": "https://www.youtube.com/watch?v=iu4e_PKz6jw"
-    }
-   ]
-  },
-  {
-   "id": "st-jisoo-1107",
-   "category": "stage",
-   "artist": "JISOO",
-   "member": "JISOO",
-   "title": "ADDICTED",
-   "where": "MBC 音乐中心 · 11/07",
-   "date": "2026-11-07",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/Rz-wG6ffJjE/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "JISOO JISOO《ADDICTED》MBC 音乐中心 直拍画面，全身造型",
-    "credit": "MBCkpop 官方直拍画面"
-   },
-   "video": "Rz-wG6ffJjE",
-   "breakdown": {
-    "top": "深灰修身长袖上衣",
-    "bottom": "黑色短裤 + 黑色腰带",
-    "shoes": "黑色过膝长靴",
-    "accessories": "黑色腰带",
-    "palette": "深灰 · 黑",
-    "brand": null
-   },
-   "swatches": [
-    "#3a3a40",
-    "#121114"
-   ],
-   "point": "短裤 + 过膝靴，只露一小段腿，深灰和黑同色系很高级。",
-   "styles": [
-    "dark",
-    "minimal"
-   ],
-   "sources": [
-    {
-     "label": "MBCkpop：JISOO 直拍（MBC 音乐中心 2026-11-07）",
-     "url": "https://www.youtube.com/watch?v=Rz-wG6ffJjE"
-    }
-   ]
-  },
-  {
-   "id": "st-jisoo-1108",
-   "category": "stage",
-   "artist": "JISOO",
-   "member": "JISOO",
-   "title": "ADDICTED",
-   "where": "SBS 人气歌谣 · 11/08",
-   "date": "2026-11-08",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/7brLQF7qYEI/maxres3.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "JISOO JISOO《ADDICTED》SBS 人气歌谣 直拍画面，全身造型",
-    "credit": "SBSKPOP ZOOM 官方直拍画面"
-   },
-   "video": "7brLQF7qYEI",
-   "breakdown": {
-    "top": "粉色亮片长袖迷你连衣裙，强调肩线",
-    "bottom": "同一条连衣裙（迷你长度）",
-    "shoes": "粉色厚底高跟鞋",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "全粉 · 亮片",
-    "brand": null
-   },
-   "swatches": [
-    "#f4a9c4",
-    "#e57fa6"
-   ],
-   "point": "一条亮片迷你裙 + 同色高跟鞋，单色从头到脚最显高。",
-   "styles": [
-    "glam"
-   ],
-   "sources": [
-    {
-     "label": "SBSKPOP ZOOM：JISOO 直拍（SBS 人气歌谣 2026-11-08）",
-     "url": "https://www.youtube.com/watch?v=7brLQF7qYEI"
-    }
-   ]
-  },
-  {
-   "id": "st-kumi-1108",
-   "category": "stage",
-   "artist": "Baby DONT Cry",
-   "member": "KUMI",
-   "title": "Replay",
-   "where": "SBS 人气歌谣 · 11/08",
-   "date": "2026-11-08",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/s0dl7KEJY9k/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "Baby DONT Cry KUMI《Replay》SBS 人气歌谣 直拍画面，全身造型",
-    "credit": "SBSKPOP ZOOM 官方直拍画面"
-   },
-   "video": "s0dl7KEJY9k",
-   "breakdown": {
-    "top": "黑色长袖上衣 / 外套",
-    "bottom": "黑色纱裙叠穿黑色紧身裤",
-    "shoes": "黑色运动鞋",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "全黑",
-    "brand": null
-   },
-   "swatches": [
-    "#121114",
-    "#2a2830"
-   ],
-   "point": "纱裙叠紧身裤，全黑也有材质层次，配运动鞋好跳舞。",
-   "styles": [
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "SBSKPOP ZOOM：KUMI 直拍（SBS 人气歌谣 2026-11-08）",
-     "url": "https://www.youtube.com/watch?v=s0dl7KEJY9k"
-    }
-   ]
-  },
-  {
-   "id": "mg-jisoo-umbrella",
-   "category": "magazine",
-   "artist": "JISOO",
-   "member": "JISOO",
-   "title": "Vogue China 2026 年 11 月号",
-   "where": "Vogue China · 2026 年 11 月号",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://biz.chosun.com/resizer/v2/GY4TMMRYGQ3TAYLBGNRWMNBRMU.png?auth=fc613cd5f8a987469d0920b365974b3ec6f15d5902e233b5bcd0ff2db0952f2a&width=800",
-    "frame": "contain",
-    "width": 800,
-    "height": 1005,
-    "alt": "JISOO 撑红伞，身穿大摆红色外套，黑色丝袜和黑鞋，全身画报",
-    "credit": "Vogue China（经朝鲜 Biz 报道）"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "宽大展开的红色大摆外套",
-    "bottom": "被外套盖住（来源只写了黑色丝袜）",
-    "shoes": "黑色高跟鞋",
-    "accessories": "红色雨伞",
-    "palette": "红 · 黑",
-    "brand": null
-   },
-   "swatches": [
-    "#a3271f",
-    "#121114"
-   ],
-   "point": "来源原话：宽大展开的红色衣服 + 黑色丝袜和鞋；大摆外套单穿就是造型。",
-   "styles": [
-    "romantic"
-   ],
-   "sources": [
-    {
-     "label": "朝鲜 Biz：지수 보그 차이나 11월호 화보（2026-11-11）",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/11/MIZDENTDGUYTKOBYGZQTMMRQGY/"
-    }
-   ]
-  },
-  {
-   "id": "mg-jisoo-black",
-   "category": "magazine",
-   "artist": "JISOO",
-   "member": "JISOO",
-   "title": "Vogue China 2026 年 11 月号",
-   "where": "Vogue China · 2026 年 11 月号",
-   "date": "2026-11-11",
-   "body": "half",
-   "image": {
-    "src": "https://biz.chosun.com/resizer/v2/GNTDKN3DHAYTGODFGJSTGY3BMQ.png?auth=6c837c43646bace43a9c9e5a3ae20e0a2d754a0b67c1ff9b418d95b0830b7079&width=800",
-    "frame": "contain",
-    "width": 800,
-    "height": 1020,
-    "alt": "JISOO 穿黑色无袖连衣裙，站在贴满海报的墙前，半身画报",
-    "credit": "Vogue China（经朝鲜 Biz 报道）"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "黑色无袖连衣裙（来源写明）",
-    "bottom": "同一条连衣裙",
-    "shoes": "画面未拍到",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "全黑",
-    "brand": null
-   },
-   "swatches": [
-    "#121114",
-    "#3a302b"
-   ],
-   "point": "一条贴身黑色无袖裙，长发 + 深色眼妆就够。",
-   "styles": [
-    "dark",
-    "minimal"
-   ],
-   "sources": [
-    {
-     "label": "朝鲜 Biz：지수 보그 차이나 11월호 화보（2026-11-11）",
-     "url": "https://biz.chosun.com/entertainment/enter_general/2026/11/11/MIZDENTDGUYTKOBYGZQTMMRQGY/"
     }
    ]
   }

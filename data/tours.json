@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30",
+ "lastUpdated": "2026-12-07",
  "timezone": "America/Los_Angeles",
  "priceNotice": "票价为价格快照，不是秒级行情，各条目标注了各自的快照日期与费用口径。官方面价未公布时会明确留空；转售价格均标明来源与查询日期。",
  "distanceNotice": "西雅图区域包括西雅图、塔科马（Tacoma）和 Eastside（贝尔维尤、雷德蒙德、柯克兰等），以及埃弗里特、肯特等周边场馆。已官宣的远期巡演（含 2027 年及更后）都会收录；场馆、开演时刻或开票未公布的会标「待公布」，不会因此跳过，也不会猜测。研究快照没有可靠的距离数据，因此没有伪造公里数或“离你最近”排序。",
@@ -12,63 +12,68 @@
  },
  "upcoming": [
   {
-   "id": "oneus-20261206",
-   "artist": "ONEUS",
-   "title": "2026 World Tour: Full Moon",
-   "tag": "FULL MOON",
+   "id": "junhee-20261218",
+   "artist": "JUNHEE（준희，A.C.E）",
+   "title": "WORLD DOMINATION CH. 02 US · 西雅图站（美国巡演收官站）",
+   "tag": "WORLD DOMINATION",
    "status": {
     "text": "官方在售",
     "ok": true
    },
    "verified": true,
-   "start": "2026-12-06T19:30",
-   "durationMinutes": 180,
+   "start": "2026-12-18T19:00",
+   "doors": "18:00",
+   "durationMinutes": 150,
    "venue": {
-    "name": "Showbox SoDo",
-    "address": "1700 1st Ave S, Seattle, WA 98134"
+    "name": "The Showbox",
+    "address": "1426 1st Ave, Seattle, WA 98101"
    },
-   "ticketUrl": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?cid=usaffdostuff",
+   "ticketUrl": "https://www.showboxpresents.com/events/detail/1690260",
    "rows": [
     {
      "label": "官方面价",
-     "value": "未公布",
-     "note": "AXS 在售"
+     "value": "待核实",
+     "note": "Showbox 官方页未列价格；Kpop Tracker 转述主办方帖子写 GA $49、VIP 加购 $69 起，尚未在 AXS 官方页核实"
     },
     {
      "label": "转售起售价",
-     "value": "约 $86 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-11-30 快照（TickPick 最低 $85.80）"
+     "value": "约 $75 起",
+     "note": "转售价（非官方面价），Concertlands 2026-12-07 快照"
+    },
+    {
+     "label": "年龄",
+     "value": "All Ages（21+ 凭证件购酒）"
     }
    ],
    "onsale": {
     "status": "on_sale",
-    "note": "AXS 官方场次页在售；原始开票时间未核实，因此不设提醒。",
+    "note": "JUNHEE 官方 X 11/20 宣布美国 8 城“Tickets on sale”；Showbox 官方页（AXS 票务）现可购票。原始开票时刻未核实，因此不设提醒。",
     "general": {
-     "label": "公开发售 · AXS 官方场次页",
-     "url": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?cid=usaffdostuff"
+     "label": "公开发售 · Showbox 官方页（AXS 票务）",
+     "url": "https://www.showboxpresents.com/events/detail/1690260"
     }
    },
-   "search": "ONEUS World Tour Full Moon Showbox SoDo AXS resale",
+   "search": "JUNHEE 준희 A.C.E 에이스 WORLD DOMINATION Showbox Seattle December 18 2026",
    "sources": [
     {
-     "label": "AXS 官方场次页",
-     "url": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?cid=usaffdostuff"
+     "label": "场馆官方页（Showbox，AXS 票务）",
+     "url": "https://www.showboxpresents.com/events/detail/1690260"
     },
     {
-     "label": "场馆官方页（Showbox）",
-     "url": "https://www.showboxpresents.com/events/detail/1593480"
+     "label": "allkpop（巡演官宣，11/24）",
+     "url": "https://www.allkpop.com/article/2026/11/aces-junhee-to-kick-off-world-domination-tour-across-10-north-american-cities"
     },
     {
-     "label": "转售页",
-     "url": "https://www.etickets.com/concerts/pop-rock/oneus-seattle-wa-12-06-2026/8272843/t"
+     "label": "JUNHEE 官方 X（11/20 开票公告）",
+     "url": "https://x.com/official_junhee/status/2123699946486706682"
     },
     {
-     "label": "Vivid Seats 转售页",
-     "url": "https://www.vividseats.com/oneus-tickets/performer/117881"
+     "label": "Kpop Tracker 活动页",
+     "url": "https://kpoptracker.net/us/events/seattle/junhee-world-domination-ch-02-us-ye/"
     },
     {
-     "label": "TixScape 转售比价页（2026-11-30 快照）",
-     "url": "https://tixscape.com/s/e/8272843"
+     "label": "Concertlands 西雅图 K-pop 比价（2026-12-07 快照）",
+     "url": "https://www.concertlands.com/states/washington/cities/seattle/genres/k-pop/pages/0"
     }
    ]
   },
@@ -96,8 +101,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $80 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-11-30 快照（TickPick 最低 $80.30）"
+     "value": "约 $99 起",
+     "note": "转售价（非官方面价），TixScape 比价 2026-12-07 快照（Ticket Network 最低 $99.09）"
     },
     {
      "label": "座位",
@@ -133,7 +138,7 @@
      "url": "https://www.allkpop.com/article/2026/11/wonho-announces-10-us-cities-for-2027-world-tour-noche"
     },
     {
-     "label": "TixScape 转售比价页（2026-11-30 快照）",
+     "label": "TixScape 转售比价页（2026-12-07 快照）",
      "url": "https://tixscape.com/s/e/8364021"
     }
    ]
@@ -169,8 +174,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $151 起",
-     "note": "转售价（非官方面价），Eventworld 2026-11-30 快照（viagogo 最低 $151）。StubHub / Vivid Seats / TixScape 当日未能打开核对。"
+     "value": "约 $216 起",
+     "note": "转售价（非官方面价），Concertlands 西雅图 K-pop 页 2026-12-07 查询（该场数据标注 2026-12-06 更新）。11/30 Eventworld 快照为 viagogo $151，平台不同不可直接比较。"
     }
    ],
    "onsale": {
@@ -207,6 +212,10 @@
     {
      "label": "Eventworld 转售页（2026-11-30 快照）",
      "url": "https://www.eventworld.com/forestella-seattle-tickets-01-23-2027/event/603537"
+    },
+    {
+     "label": "Concertlands 西雅图 K-pop 比价页（2026-12-07 查询）",
+     "url": "https://www.concertlands.com/states/washington/cities/seattle/genres/k-pop/pages/0"
     }
    ]
   },
@@ -235,8 +244,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $77 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-11-30 快照（Ticket Network 最低 $76.78）"
+     "value": "约 $75 起",
+     "note": "转售价（非官方面价），TixScape 比价 2026-12-07 快照（Ticket Network 最低 $74.99）"
     },
     {
      "label": "年龄",
@@ -263,8 +272,57 @@
      "url": "https://goseeshows.com/seattle/shows/2027-03-31-showbox-at-the-market-hyukoh/"
     },
     {
-     "label": "TixScape 转售比价页（2026-11-30 快照）",
+     "label": "TixScape 转售比价页（2026-12-07 快照）",
      "url": "https://tixscape.com/s/e/8359259"
+    }
+   ]
+  },
+  {
+   "id": "justb-20270401",
+   "artist": "JUST B（저스트비）",
+   "title": "K-POP RAVE 2027 NORTH AMERICA TOUR · 西雅图站",
+   "tag": "K-POP RAVE",
+   "status": {
+    "text": "场馆待公布",
+    "ok": true
+   },
+   "verified": true,
+   "timeTbd": true,
+   "start": "2027-04-01T00:00",
+   "venue": {
+    "name": "待公布（Seattle, WA）",
+    "address": "Seattle, WA"
+   },
+   "ticketUrl": "https://www.instagram.com/p/Dgd_ZoGqL2u/",
+   "rows": [
+    {
+     "label": "官方面价",
+     "value": "待公布"
+    },
+    {
+     "label": "开演时间",
+     "value": "待公布",
+     "note": "官方海报只写了 APR 01 SEATTLE"
+    },
+    {
+     "label": "场馆",
+     "value": "待公布",
+     "note": "官方海报未写场馆；Kpop Tracker 列为 Neumos，但未见官方或场馆页面确认，暂不采用"
+    },
+    {
+     "label": "开票",
+     "value": "待公布"
+    }
+   ],
+   "search": "JUSTB JUST B 저스트비 KPOP RAVE 2027 North America tour Seattle April 1",
+   "sources": [
+    {
+     "label": "主办方 MOD.ONE 官方 Instagram 公告（2026-12-02，海报含 APR 01 SEATTLE）",
+     "url": "https://www.instagram.com/p/Dgd_ZoGqL2u/"
+    },
+    {
+     "label": "Kpop Tracker 活动页",
+     "url": "https://kpoptracker.net/us/events/seattle/justb-kpop-rave-2027-north-america-tour-seattle/"
     }
    ]
   },
@@ -298,7 +356,7 @@
     {
      "label": "开票",
      "value": "待公布",
-     "note": "2026-11-30 复查：Tacoma Dome 官网活动列表仍未出现 TXT；KPOPS 巡演页（11/29 查询）仍写“Tickets not announced”，北美 7 城只公布了城市和日期。场馆、开演时刻和开票时间仍未公布，因此不设开票提醒"
+     "note": "2026-12-07 复查：Tacoma Dome 官网活动列表仍未出现 TXT；KPOPS 巡演页（12/3 更新）仍写 Tacoma “Tickets not announced”；BIGHIT 官方巡演页需 JS 渲染、抓取不到。亚洲场（高雄 3/6–7）12/1 起才公布开票，北美场馆、开演时刻和开票时间仍未公布，因此不设开票提醒"
     }
    ],
    "search": "TOMORROW X TOGETHER TXT 투모로우바이투게더 STEAL THE WIND Tacoma 塔科马 2027-05-04",
@@ -316,7 +374,7 @@
      "url": "https://consequence.net/2026/08/tomorrow-x-together-2026-2027-steal-the-wind-world-tour-dates/"
     },
     {
-     "label": "KPOPS 巡演页（2026-11-20 查询）",
+     "label": "KPOPS 巡演页（2026-12-07 查询）",
      "url": "https://www.kpops.co/en/artists/txt/topics/steal-the-wind-world-tour-2026-2027"
     }
    ]
@@ -345,8 +403,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $69 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-11-30 快照（西雅图 Lumen Field，Ticket Network 最低 $68.73）"
+     "value": "约 $55 起",
+     "note": "转售价（非官方面价），TixScape 比价 2026-12-07 快照（西雅图 Lumen Field，Ticket Network 最低 $55.34）"
     },
     {
      "label": "阵容",
@@ -383,7 +441,7 @@
      "url": "https://news.livenationentertainment.com/news/stray-kids-announce-2027-world-tour-run-it-across-north-america-europe-and-the-uk"
     },
     {
-     "label": "TixScape 转售比价页（2026-11-30 快照）",
+     "label": "TixScape 转售比价页（2026-12-07 快照）",
      "url": "https://tixscape.com/s/e/8361510"
     }
    ]
@@ -421,8 +479,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "下午场约 $110 起 / 晚场约 $92 起",
-     "note": "多平台比价最低含费价（含转售，非官方面价），UPFRONT 比价页 2026-11-30 查询（与 11/23 相同）"
+     "value": "下午场约 $102 起 / 晚场约 $84 起",
+     "note": "多平台比价最低价（含转售，非官方面价），Concertlands 2026-12-07 快照。UPFRONT 比价页 12/7 仍停留在 11/21 数据，未再采用。"
     }
    ],
    "onsale": {
@@ -456,11 +514,29 @@
     {
      "label": "UPFRONT 比价页（2026-11-23 查询）",
      "url": "https://upfront.tickets/guides/kpop-demon-hunters-golden-world-tour-tickets/"
+    },
+    {
+     "label": "Concertlands 西雅图周边 K-pop 比价（2026-12-07 快照）",
+     "url": "https://www.concertlands.com/states/washington/cities/seattle/genres/k-pop/pages/0"
     }
    ]
   }
  ],
  "past": [
+  {
+   "title": "ONEUS · 12/6 · Showbox SoDo",
+   "text": "2026 World Tour: Full Moon 西雅图场已结束；原记录为 19:30 开演，AXS 官方在售，转售约 $86 起（TixScape 2026-11-30 快照，TickPick 最低 $85.80）。",
+   "links": [
+    {
+     "label": "AXS 官方场次页",
+     "url": "https://www.axs.com/events/1593480/2026-oneus-world-tour-full-moon-tickets?cid=usaffdostuff"
+    },
+    {
+     "label": "场馆官方页（Showbox）",
+     "url": "https://www.showboxpresents.com/events/detail/1593480"
+    }
+   ]
+  },
   {
    "title": "HOHYUN · 11/20 · Baba Yaga",
    "text": "petrichor: the tour 西雅图场已结束；原记录为 20:00 开演、19:00 开门，官方面价 GA $20 / VIP $60（VenuePilot 2026-11-05 快照，含费约 $24.77 / $68.02），嘉宾 slone。",
@@ -556,5 +632,5 @@
    "cancelled": true
   }
  ],
- "pastSummary": "已结束 / 已取消 · aespa 10/10、UAU 10/11、TEN 10/17、Epik High 10/22、MONSTA X 10/24、ARTMS 10/25、Epik High 10/25、TAEMIN 10/25（取消）、KOYOTE 11/14、BOYNEXTDOOR 11/15、KATSEYE 11/17、HOHYUN 11/20"
+ "pastSummary": "已结束 / 已取消 · aespa 10/10、UAU 10/11、TEN 10/17、Epik High 10/22、MONSTA X 10/24、ARTMS 10/25、Epik High 10/25、TAEMIN 10/25（取消）、KOYOTE 11/14、BOYNEXTDOOR 11/15、KATSEYE 11/17、HOHYUN 11/20、ONEUS 12/6"
 }
