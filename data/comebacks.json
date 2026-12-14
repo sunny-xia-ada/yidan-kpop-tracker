@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07",
+ "lastUpdated": "2026-12-14",
  "trackedArtists": {
   "note": "名单仅为参考：回归按每月新闻收集，没有固定名单；以后可在此维护固定追踪名单。",
   "groups": [
@@ -509,7 +509,7 @@
    "group": "girl",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -529,7 +529,7 @@
     },
     {
      "label": "状态",
-     "value": "即将发行"
+     "value": "已发行（MV 已公开）"
     }
    ],
    "note": "约 11 个月来首次 solo 新歌，本人作词作曲，也是她第一首圣诞季 solo 曲。",
@@ -549,11 +549,11 @@
    "id": "cb-81",
    "artist": "KIM JI WOONG（金知雄，ZEROBASEONE）",
    "title": "首张 EP《NOISE IN BLUE》",
-   "sortKey": "2026-12-14T12:00",
+   "sortKey": "2026-12-14T18:00",
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -568,8 +568,8 @@
     },
     {
      "label": "发行日期",
-     "value": "2026-12-14 12:00 · KST",
-     "note": "西雅图：12/13 周日 19:00 PST"
+     "value": "2026-12-14 18:00 · KST",
+     "note": "原定 12:00；MV 12:00 先公开，音源当天改到 18:00 上线（西雅图：12/14 周一 01:00 PST）"
     },
     {
      "label": "类型",
@@ -577,7 +577,7 @@
     },
     {
      "label": "状态",
-     "value": "已官宣"
+     "value": "已发行（主打曲《NOISE》MV 已公开）"
     }
    ],
    "search": "Kim Ji Woong 김지웅 ZEROBASEONE NOISE IN BLUE 1st EP",
@@ -589,6 +589,14 @@
     {
      "label": "The Korea Herald",
      "url": "https://www.koreaherald.com/article/10948880"
+    },
+    {
+     "label": "KIM JI WOONG 官方：1st EP OUT NOW（Mnet Plus）",
+     "url": "https://artist.mnetplus.world/main/stg/kimjiwoong/contents/6b1fb012241d232e093b268d"
+    },
+    {
+     "label": "KpopStarz（12/14，音源延到 18:00）",
+     "url": "https://www.kpopstarz.com/articles/323571/20261214/kim-ji-woong-noise-ep-retraso-seis-horas.htm"
     }
    ]
   },
@@ -600,7 +608,7 @@
    "group": "boy",
    "badges": [
     {
-     "text": "新官宣",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -620,7 +628,7 @@
     },
     {
      "label": "状态",
-     "value": "已官宣"
+     "value": "已发行（12/14 配信开始）"
     }
    ],
    "note": "Hey! Say! JUMP 山田凉介与 SEVENTEEN 净汉的合作曲，由 Storm Labels 发行。",
@@ -633,6 +641,10 @@
     {
      "label": "音楽ナタリー",
      "url": "https://natalie.mu/music/news/699294"
+    },
+    {
+     "label": "Storm Labels 官方：配信开始公告",
+     "url": "https://web.storm-labels.co.jp/s/st/news/detail/14681?ima=0606"
     }
    ]
   },
@@ -1168,7 +1180,7 @@
    "group": "girl",
    "badges": [
     {
-     "text": "日本出道",
+     "text": "已发行",
      "ok": true
     },
     {
@@ -1191,7 +1203,7 @@
     },
     {
      "label": "状态",
-     "value": "预购中"
+     "value": "已发行"
     }
    ],
    "search": "NMIXX 엔믹스 N=MIXX 日本出道 Japan debut",
@@ -4011,6 +4023,472 @@
    "search": "ILLIT BREAK EVEN fifth mini album Seattle PDT 西雅图",
    "sources": [],
    "id": "cb-46"
+  },
+  {
+   "id": "cb-89",
+   "artist": "N.Flying（엔플라잉）",
+   "title": "特别单曲《Snowball》（스노우볼）",
+   "sortKey": "2026-12-14T18:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "乐队",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-12（FNC 公开 special clip 预告）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-14 18:00 · KST",
+     "note": "西雅图：12/14 周一 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "冬季特别单曲"
+    },
+    {
+     "label": "状态",
+     "value": "官宣 12/14 18:00 KST 上线（本次未单独核实上线页面）"
+    }
+   ],
+   "note": "10 月第 9 张迷你专辑《Still》后约两个月的冬季歌，李承协参与作词作曲编曲；12/24–26 高丽大学和井体育馆演唱会已售罄。",
+   "search": "N.Flying 엔플라잉 Snowball 스노우볼 special single",
+   "sources": [
+    {
+     "label": "allkpop",
+     "url": "https://www.allkpop.com/article/2026/12/nflying-previews-winter-single-snowball-ahead-of-december-14-release"
+    },
+    {
+     "label": "TopStarNews（韩文）",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16296156"
+    }
+   ]
+  },
+  {
+   "id": "cb-90",
+   "artist": "ICHILLIN'（아이칠린）",
+   "title": "冬季歌《Winter Scent》",
+   "sortKey": "2026-12-16T20:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "女团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-02（Coming Soon 预告片）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-16 20:00 · KST",
+     "note": "西雅图：12/16 周三 03:00 PST；预告片只写“新项目”公开时间，曲名来自 12/3 Listening Session 预告"
+    },
+    {
+     "label": "类型",
+     "value": "冬季原声风新歌（发行形式待公布）"
+    },
+    {
+     "label": "状态",
+     "value": "即将发行"
+    }
+   ],
+   "note": "约 1 年 5 个月来首次全员回归（上一张是 2025 年 7 月第 4 张迷你专辑《WILD CHERRY》）。",
+   "search": "ICHILLIN' 아이칠린 Winter Scent December 16",
+   "sources": [
+    {
+     "label": "allkpop",
+     "url": "https://www.allkpop.com/article/2026/12/ichillin-announces-comeback-as-a-full-group-after-17-month-hiatus"
+    }
+   ]
+  },
+  {
+   "id": "cb-91",
+   "artist": "SUPER JUNIOR-D&E（东海 & 银赫）",
+   "title": "先行曲《FACE CHECK》MV",
+   "sortKey": "2026-12-16T00:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "男团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-09 00:00 KST（官方 SNS 公布日程）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-16",
+     "note": "具体时刻待公布（排序暂按当天 00:00）"
+    },
+    {
+     "label": "类型",
+     "value": "正规 2 辑先行曲 MV"
+    },
+    {
+     "label": "状态",
+     "value": "即将发行"
+    }
+   ],
+   "note": "小分队出道 15 周年；12/5 在高雄 AAA 2026 首次公开《FACE CHECK》舞台。",
+   "search": "SUPER JUNIOR-D&E 슈퍼주니어-D&E FACE CHECK pre-release",
+   "sources": [
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1895346wpp/super-junior-de-announces-comeback-schedule-for-studio-album-the-15-15-part-1"
+    },
+    {
+     "label": "StarNews（英文）",
+     "url": "https://www.starnewskorea.com/en/music/2026/12/09/2026120914472414033"
+    }
+   ]
+  },
+  {
+   "id": "cb-92",
+   "artist": "SUPER JUNIOR-D&E（东海 & 银赫）",
+   "title": "正规 2 辑《THE 15/15 Part 1》",
+   "sortKey": "2027-01-04T18:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "男团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-09"
+    },
+    {
+     "label": "发行日期",
+     "value": "2027-01-04 18:00 · KST",
+     "note": "西雅图：1/4 周一 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "正规专辑"
+    },
+    {
+     "label": "状态",
+     "value": "已官宣"
+    }
+   ],
+   "search": "SUPER JUNIOR-D&E THE 15/15 Part 1 second full album January 4",
+   "sources": [
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1895346wpp/super-junior-de-announces-comeback-schedule-for-studio-album-the-15-15-part-1"
+    },
+    {
+     "label": "StarNews（英文）",
+     "url": "https://www.starnewskorea.com/en/music/2026/12/09/2026120914472414033"
+    }
+   ]
+  },
+  {
+   "id": "cb-93",
+   "artist": "Stray Kids",
+   "title": "数字专辑《SKZ-REPLAY 2026 Pt.2》",
+   "sortKey": "2026-12-17T14:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "男团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-10（曲目表公开）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2026-12-17 14:00 · KST",
+     "note": "西雅图：12/16 周三 21:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "年末数字专辑（21 首）"
+    },
+    {
+     "label": "状态",
+     "value": "即将发行"
+    }
+   ],
+   "note": "含新歌《Irreplaceable》、日语歌《Christmas Love》韩语版、18 首此前在 YouTube 公开的 SKZ-PLAYER/RECORD 曲，以及《Side Effects》Festival 版。",
+   "search": "Stray Kids 스트레이 키즈 SKZ-REPLAY 2026 Pt.2 Irreplaceable",
+   "sources": [
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2"
+    },
+    {
+     "label": "TopStarNews Global",
+     "url": "https://global.topstarnews.net/en/articleView.html?idxno=16294176"
+    }
+   ]
+  },
+  {
+   "id": "cb-94",
+   "artist": "NouerA（누에라）",
+   "title": "迷你专辑《TOAST》",
+   "sortKey": "2027-01-06T18:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "男团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-12（首支预告）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2027-01-06 18:00 · KST",
+     "note": "西雅图：1/6 周三 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "迷你专辑"
+    },
+    {
+     "label": "状态",
+     "value": "已官宣"
+    }
+   ],
+   "search": "NouerA 누에라 TOAST mini album January 6",
+   "sources": [
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1896483wpp/nouera-announces-comeback-date-with-toast-teaser"
+    },
+    {
+     "label": "bnt 뉴스（韩文）",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612140024"
+    }
+   ]
+  },
+  {
+   "id": "cb-95",
+   "artist": "IU（아이유）",
+   "title": "正规 6 辑（专辑名待公布）",
+   "sortKey": "2027-01-04T18:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "SOLO",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-14（“stranger” 预告片）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2027-01-04 18:00 · KST",
+     "note": "西雅图：1/4 周一 01:00 PST；预告片只写时间，专辑名和主打曲未公布"
+    },
+    {
+     "label": "类型",
+     "value": "正规专辑"
+    },
+    {
+     "label": "状态",
+     "value": "已官宣"
+    }
+   ],
+   "note": "继 2021 年《LILAC》后近六年的首张正规专辑；原定 2026 年发行，7 月因耳疾延期。Instagram 简介改为“Unknown Person”加同一时间，但这不是官方确认的专辑名。",
+   "search": "IU 아이유 6th full album stranger January 4 2027",
+   "sources": [
+    {
+     "label": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/entertainment/iu-teases-sixth-fulllength-album-with-stranger-teaser/13021206"
+    },
+    {
+     "label": "Maeil Business（韩文）",
+     "url": "https://www.mk.co.kr/news/entertain/12233075"
+    }
+   ]
+  },
+  {
+   "id": "cb-96",
+   "artist": "NewJeans（Haerin、Hyein）",
+   "title": "新专辑（标题待公布）",
+   "sortKey": "2027-06-30T00:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "新官宣",
+     "ok": true
+    },
+    {
+     "text": "女团",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "公布日期",
+     "value": "2026-12-08（ADOR Weverse 公告）"
+    },
+    {
+     "label": "发行日期",
+     "value": "2027 年上半年",
+     "note": "具体日期待公布（排序暂放 6 月底）"
+    },
+    {
+     "label": "类型",
+     "value": "专辑"
+    },
+    {
+     "label": "状态",
+     "value": "已官宣"
+    }
+   ],
+   "note": "目前确认参与的只有 Haerin 和 Hyein；Minji 转向演戏、Hanni 继续 solo。是 2024 年 6 月《Supernatural》后首张新专辑。",
+   "search": "NewJeans 뉴진스 Haerin Hyein new album 2027 ADOR",
+   "sources": [
+    {
+     "label": "Yonhap News Agency",
+     "url": "https://en.yna.co.kr/view/AEN20261208005651315"
+    },
+    {
+     "label": "NME",
+     "url": "https://www.nme.com/news/music/newjeans-confirm-new-album-is-coming-in-2027-3978283"
+    }
+   ]
+  },
+  {
+   "id": "cb-97",
+   "artist": "tripleS Aura（트리플에스 아우라）",
+   "title": "小分队出道单曲《Dream Drip》",
+   "sortKey": "2026-12-11T18:00",
+   "group": "girl",
+   "badges": [
+    {
+     "text": "已发行",
+     "ok": true
+    },
+    {
+     "text": "女团 · 小分队",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "发行日期",
+     "value": "2026-12-11 18:00 · KST",
+     "note": "西雅图：12/11 周五 01:00 PST"
+    },
+    {
+     "label": "类型",
+     "value": "数字单曲（冬季抒情）"
+    },
+    {
+     "label": "状态",
+     "value": "已发行；12/12 音乐中心出道舞台"
+    }
+   ],
+   "note": "tripleS 抒情小分队，成员 SeoYeon、JooBin、ShiOn、SeoAh；歌曲 10 月首尔 ANDLESS 演唱会先公开过。",
+   "search": "tripleS Aura 트리플에스 아우라 Dream Drip debut",
+   "sources": [
+    {
+     "label": "Soompi",
+     "url": "https://www.soompi.com/article/1895321wpp/triples-aura-unveils-concept-photos-for-debut-single-dream-drip"
+    },
+    {
+     "label": "MBCkpop：音乐中心出道舞台（2026-12-12）",
+     "url": "https://www.youtube.com/watch?v=vUbSfBSbxLA"
+    }
+   ]
+  },
+  {
+   "id": "cb-98",
+   "artist": "KANGDANIEL（강다니엘）",
+   "title": "特别专辑《NEW TAKE》",
+   "sortKey": "2026-12-10T18:00",
+   "group": "boy",
+   "badges": [
+    {
+     "text": "已发行",
+     "ok": true
+    },
+    {
+     "text": "SOLO",
+     "ok": false
+    }
+   ],
+   "rows": [
+    {
+     "label": "发行日期",
+     "value": "2026-12-10 18:00 · KST",
+     "note": "生日当天突击发行"
+    },
+    {
+     "label": "类型",
+     "value": "5 首重编 EP"
+    },
+    {
+     "label": "状态",
+     "value": "已发行"
+    }
+   ],
+   "note": "《Backseat Promises》《Little Bit Lost》《Watercolor》《Stay》乐队版，加《Blue (White Ver.)》古典流行改编。",
+   "search": "Kang Daniel 강다니엘 NEW TAKE birthday album",
+   "sources": [
+    {
+     "label": "Korea JoongAng Daily",
+     "url": "https://www.koreajoongangdaily.com/entertainment/kang-daniel-revisits-hits-on-birthday-release/13016606"
+    },
+    {
+     "label": "Chosun Ilbo（英文）",
+     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/10/766H5QKMJJETHFJ5DWZLK5FI4Y/"
+    }
+   ]
   }
  ]
 }
