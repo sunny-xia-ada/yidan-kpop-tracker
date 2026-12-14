@@ -1,12 +1,254 @@
 {
- "lastUpdated": "2026-12-07",
+ "lastUpdated": "2026-12-14",
  "sections": [
   {
    "id": "month",
    "title": "过去一个月的舞台",
-   "range": "2026-11-07 – 12-07",
-   "note": "说明：窗口为 2026-11-07 至 2026-12-07，男团女团都收。只收录能核验到电视台官方 YouTube 完整舞台（或已标明的获奖 / 安可片段）的场次。M Countdown 已于 10/22 收官至 2027 年；12/1 The Show 官方频道未见新舞台上传，故未收；12/2 Show Champion 一位为 BIGBANG《GiiiRIP》（该曲首冠），官方频道未见 BIGBANG 舞台，故未单列。Arirang TV SHOW K-POP 每周一播出；12/7 第 8 期一位暂未查到可靠报道。",
+   "range": "2026-11-14 – 12-14",
+   "note": "说明：窗口为 2026-11-14 至 2026-12-14，男团女团都收。只收录能核验到电视台官方 YouTube 完整舞台（或已标明的获奖 / 安可片段）的场次。12/7–12/13 多数音放停播：M Countdown 已于 10/22 收官至 2027 年；The Show 11/24–12/29 休播；12/9 Show Champion 为下半年回顾颁奖特辑（回放，无新舞台，冠军曲 ILLIT《You're Under Arrest》）；音乐银行 12/11 起停播至 1/8，12/11 K-Chart 一位 EXO-KASE《Waking Up The City》（7,232 分，首冠）只在官网公布、无舞台；人气歌谣 12/13 起停播至 1/10；音乐中心 12/19 为年度特辑。Arirang TV SHOW K-POP 每周一播出：12/7 第 8 期一位为 A2O LITE《NEON》（8,277 分，本人未登台）；12/14 第 9 期为粉丝投票「the GIFT」特辑，LIGHTSUM 获奖。音乐中心 12/12 的抒情 / trot 歌手舞台（朴贤奎、郑惠琳、Kyeongja C、朴成温）及 Navillera、DDB 未收。",
    "items": [
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "LIGHTSUM《Merry Kiss (KR ver.)》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期特别舞台（官方标注 Special Stage）；本期为粉丝投票特别奖「the GIFT」特辑，LIGHTSUM 拿下出道 5 年来首个音乐节目奖杯。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=vg9ySiO8xbw"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "AHOF《RUN TO YOU》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=BaRUUGJn8Wo"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "EVNNE《BLESS + A-ok》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期特别舞台（官方标注 Special Stage）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=U_H0WNtwMj0"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "idntt《Linda Mía》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=rjLn-znhanE"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "TUNEXX《BLUE MODE》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台（同场另翻唱 EXO《初雪》）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=G5rrIJQFYaQ"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "VAYONN《Watta Day》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=SeivoGrCGAg"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "OURBIRTHDAY《SQUEEZY》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=8478L1n8nfk"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "KEYVITUP《NAGARI (Louder ver.)》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期特别舞台（官方标注 Special Stage）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=z9b8UCTzkrc"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "Kevin Moon（THE BOYZ）《FREECHILD (let artists and angels sing)》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期特别舞台（官方标注 Special Stage）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=QhHQQ_BIXYc"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "Jacob Bae（THE BOYZ）《Hold Me》（안아줘요）",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期特别舞台（官方标注 Special Stage）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=ZE2wImllt70"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "X:IN《ZZIRIT (Feat. Luísa Sonza) + Brain Chemistry》",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期特别舞台（官方标注 Special Stage）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=FA26IU-KBr0"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "dodree《HAWWAH》（夏渦）",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=mEezIFHMMpQ"
+     }
+    },
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "MMZ《Luv you Nyan!》（왠지 사랑한다냥!）",
+     "basisLabel": null,
+     "note": "SHOW K-POP 第 9 期舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=ikNoeO310-c"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "tripleS Aura《Dream Drip》",
+     "basisLabel": null,
+     "note": "tripleS 抒情小分队出道舞台。本期一位为 ILLIT《You're Under Arrest》（7,935 分，第 8 冠，本人未登台），候选 RESCENE《With》、A2O LITE《NEON》。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=vUbSfBSbxLA"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "A2O MAY《BAD HABITS TONITE》",
+     "basisLabel": null,
+     "note": "音中回归舞台（10/18 发行的单曲）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=K8ImFXEE8JY"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "ONF《White》",
+     "basisLabel": null,
+     "note": "音中舞台（同场另有《Open The Door》，mfY8NH-NJrU）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=Re3zDWOvOB0"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "Keyveatz《HAH!》",
+     "basisLabel": null,
+     "note": "音中舞台（同场另有《A1ㄱ》，-qNGTfYy8MU）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=s2xSHp4wICQ"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "Big Ocean《Make a wish》（촛불하나）",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=J6-jhNHsFls"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "Lee YeJi《Critical Love》",
+     "basisLabel": null,
+     "note": "音中舞台（同场另有《Cicada》（매미），QJDreq_Gg-E）。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=W8Sr_9EiGoY"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "AtHeart《Say It》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=9wiOO1UlvgA"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "OF'CORE《White Noise》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=o1OUQDwieFA"
+     }
+    },
+    {
+     "program": "SHOW! MUSIC CORE",
+     "date": "2026-12-12",
+     "title": "H&H BOYS《Run It Back》",
+     "basisLabel": null,
+     "note": "音中舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=QUynWJqwszQ"
+     }
+    },
     {
      "program": "SHOW K-POP",
      "date": "2026-12-07",
@@ -963,123 +1205,46 @@
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=yWuDTKE3gUE"
      }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-13",
-     "title": "TWS《Call My Name》",
-     "basisLabel": null,
-     "note": "该曲首个一位（9,857 分）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=MhOtnO78nwE"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-13",
-     "title": "ATEEZ《UP》",
-     "basisLabel": null,
-     "note": "专辑发售当天的首个打歌舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=TdIMd4AU_t4"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-13",
-     "title": "CHAERYEONG（ITZY）《Lovesick》",
-     "basisLabel": null,
-     "note": "solo 出道后首个打歌舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=SvMlIwTJdAg"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-13",
-     "title": "JISOO《ADDICTED》",
-     "basisLabel": null,
-     "note": "本周音乐银行舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=gr5OAHg4QnY"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-13",
-     "title": "NCT DREAM《Boogie Woogie》",
-     "basisLabel": null,
-     "note": "首个打歌舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=sz4c8LG8LJU"
-     }
-    },
-    {
-     "program": "MUSIC BANK",
-     "date": "2026-11-13",
-     "title": "BESTie《연애의 조건 (Love Options)》",
-     "basisLabel": null,
-     "note": "首周音乐银行舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=InaRJ8kI8qE"
-     }
-    },
-    {
-     "program": "SHOW CHAMPION",
-     "date": "2026-11-11",
-     "title": "RESCENE《With》",
-     "basisLabel": null,
-     "note": "第二冠（与 The Show 背靠背）。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=EEMdvAl21pQ"
-     }
-    },
-    {
-     "program": "INKIGAYO",
-     "date": "2026-11-08",
-     "title": "JISOO《ADDICTED》",
-     "basisLabel": null,
-     "note": "首周人气歌谣舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=CEeI4XUeUFo"
-     }
-    },
-    {
-     "program": "SHOW! MUSIC CORE",
-     "date": "2026-11-07",
-     "title": "JISOO《ADDICTED》",
-     "basisLabel": null,
-     "note": "首周音中舞台。",
-     "link": {
-      "label": "看舞台",
-      "url": "https://www.youtube.com/watch?v=sEfYW7-T3gc"
-     }
     }
    ]
   },
   {
    "id": "hot",
    "title": "过去三个月很火的舞台",
-   "range": "2026-09-07 – 12-07",
+   "range": "2026-09-14 – 12-14",
    "note": "只收有可核实热度证据的舞台，每条都注明热度依据；来不及追直播时从这里往回补。",
    "items": [
+    {
+     "program": "SHOW K-POP",
+     "date": "2026-12-14",
+     "title": "LIGHTSUM《Merry Kiss (KR ver.)》",
+     "basisLabel": "热度依据：",
+     "note": "SHOW K-POP 粉丝投票特别奖「the GIFT」（预投票 + 直播投票），出道 5 年来首个音乐节目奖杯。链接为同期特别舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=vg9ySiO8xbw"
+     }
+    },
     {
      "program": "INKIGAYO",
      "date": "2026-12-06",
      "title": "ILLIT《You're Under Arrest》（체포하겠어）",
      "basisLabel": "热度依据：",
-     "note": "共 6 个音乐节目一位：音乐银行 11/6（9,803 分）、SHOW K-POP 11/23（8,064 分）、音中 12/5（7,733 分）、人气歌谣 12/6（6,552 分）等（kpopsurgery 转 Soompi）。",
+     "note": "共 8 个音乐节目一位：音乐银行 11/6（9,803 分）、SHOW K-POP 11/23（8,064 分）、音中 12/5（7,733 分）、人气歌谣 12/6（6,552 分）、Show Champion 12/9（下半年回顾特辑冠军曲）、音中 12/12（7,935 分，本人未登台）等（Soompi）。",
      "link": {
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=DAnG5z84bK4"
+     }
+    },
+    {
+     "program": "MUSIC BANK",
+     "date": "2026-12-04",
+     "title": "EXO-KASE《Waking Up The City》",
+     "basisLabel": "热度依据：",
+     "note": "音乐银行 12/11 K-Chart 一位（7,232 分，ILLIT 5,779 分、MARK 3,855 分），小分队首个音乐节目奖杯；当周停播只在官网公布，链接为 12/4 回归舞台。",
+     "link": {
+      "label": "看舞台",
+      "url": "https://www.youtube.com/watch?v=DGUa7Z_6DkE"
      }
     },
     {
@@ -1164,7 +1329,7 @@
      "date": "2026-11-01",
      "title": "A2O LITE《NEON》",
      "basisLabel": "热度依据：",
-     "note": "出道约两周内第八冠（6,576 分）；11/8 人气歌谣再拿三冠王和第 11 冠（本人未登台）。",
+     "note": "出道约两周内第八冠（6,576 分）；11/8 人气歌谣再拿三冠王和第 11 冠（本人未登台）。12/7 SHOW K-POP 再拿该节目第三冠（8,277 分），累计 12 个音乐节目一位。",
      "link": {
       "label": "看舞台",
       "url": "https://www.youtube.com/watch?v=iwOZifCuwOk"

@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07",
+ "lastUpdated": "2026-12-14",
  "timezone": "America/Los_Angeles",
  "priceNotice": "票价为价格快照，不是秒级行情，各条目标注了各自的快照日期与费用口径。官方面价未公布时会明确留空；转售价格均标明来源与查询日期。",
  "distanceNotice": "西雅图区域包括西雅图、塔科马（Tacoma）和 Eastside（贝尔维尤、雷德蒙德、柯克兰等），以及埃弗里特、肯特等周边场馆。已官宣的远期巡演（含 2027 年及更后）都会收录；场馆、开演时刻或开票未公布的会标「待公布」，不会因此跳过，也不会猜测。研究快照没有可靠的距离数据，因此没有伪造公里数或“离你最近”排序。",
@@ -37,8 +37,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $75 起",
-     "note": "转售价（非官方面价），Concertlands 2026-12-07 快照"
+     "value": "约 $78 起",
+     "note": "转售价（非官方面价），Concertlands 2026-12-14 快照"
     },
     {
      "label": "年龄",
@@ -72,7 +72,7 @@
      "url": "https://kpoptracker.net/us/events/seattle/junhee-world-domination-ch-02-us-ye/"
     },
     {
-     "label": "Concertlands 西雅图 K-pop 比价（2026-12-07 快照）",
+     "label": "Concertlands 西雅图 K-pop 比价（2026-12-14 快照）",
      "url": "https://www.concertlands.com/states/washington/cities/seattle/genres/k-pop/pages/0"
     }
    ]
@@ -101,8 +101,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $99 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-12-07 快照（Ticket Network 最低 $99.09）"
+     "value": "约 $92 起",
+     "note": "转售价（非官方面价），TixScape 比价 2026-12-14 快照（sitickets 最低 $92.00；Ticket Network $99.09）"
     },
     {
      "label": "座位",
@@ -138,7 +138,7 @@
      "url": "https://www.allkpop.com/article/2026/11/wonho-announces-10-us-cities-for-2027-world-tour-noche"
     },
     {
-     "label": "TixScape 转售比价页（2026-12-07 快照）",
+     "label": "TixScape 转售比价页（2026-12-14 快照）",
      "url": "https://tixscape.com/s/e/8364021"
     }
    ]
@@ -174,8 +174,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $216 起",
-     "note": "转售价（非官方面价），Concertlands 西雅图 K-pop 页 2026-12-07 查询（该场数据标注 2026-12-06 更新）。11/30 Eventworld 快照为 viagogo $151，平台不同不可直接比较。"
+     "value": "约 $205 起",
+     "note": "转售价（非官方面价），Concertlands 西雅图 K-pop 页 2026-12-14 查询（该场数据标注 2026-12-13 更新）"
     }
    ],
    "onsale": {
@@ -214,8 +214,134 @@
      "url": "https://www.eventworld.com/forestella-seattle-tickets-01-23-2027/event/603537"
     },
     {
-     "label": "Concertlands 西雅图 K-pop 比价页（2026-12-07 查询）",
+     "label": "Concertlands 西雅图 K-pop 比价页（2026-12-14 查询）",
      "url": "https://www.concertlands.com/states/washington/cities/seattle/genres/k-pop/pages/0"
+    }
+   ]
+  },
+  {
+   "id": "onewe-20270204",
+   "artist": "ONEWE（원위）",
+   "title": "2027 ONEWE 6th Live Concert 'O! NEW E!volution VI' IN USA · 西雅图站（美国巡演收官站）",
+   "tag": "O! NEW E!volution VI",
+   "status": {
+    "text": "12/14 已开票",
+    "ok": true
+   },
+   "verified": true,
+   "start": "2027-02-04T19:00",
+   "doors": "18:00",
+   "durationMinutes": 150,
+   "venue": {
+    "name": "Substation",
+    "address": "645 NW 45th St, Seattle, WA 98107"
+   },
+   "ticketUrl": "https://www.leopresents.com/tm-event/2027-onewe-world-tour-o-new-evolution-vi-in-usa-live-in-seattle-wa/",
+   "rows": [
+    {
+     "label": "演出形式",
+     "value": "韩国 5 人乐队（Yonghoon、Kanghyun、Harin、Dongmyeong、Giuk）的品牌演唱会美国巡演",
+     "note": "乐队巡演，不是偶像舞团；1/6 纽约开始，西雅图 2/4 为 15 城最后一站"
+    },
+    {
+     "label": "官方面价",
+     "value": "GA $50 起",
+     "note": "主办方 Leo Presents 西雅图场官方页：GA $50、GA + Hi Touch $75、VIP $125、VVIP $150、Everything $500；另有不含入场的 Skip The Line $20、You+ 合照 $75。页面价格区间 $25.23–$535.33（含加购项与费用口径未说明）"
+    },
+    {
+     "label": "转售起售价",
+     "value": "暂无可靠快照",
+     "note": "12/14 刚开票，比价站只显示 $25 起的票面区间（与官方加购项价格重合），未采用"
+    },
+    {
+     "label": "年龄",
+     "value": "18+"
+    }
+   ],
+   "onsale": {
+    "status": "on_sale",
+    "note": "公开发售 12/14（周一）08:00 PT（主办方 Leo Presents 公布为 10:00 CST；K-POP SCOPE 12/12 报道换算）。西雅图场经 TicketWeb（Ticketmaster 旗下）售票。未见预售。",
+    "general": {
+     "label": "公开发售 · Leo Presents 官方页（TicketWeb）",
+     "start": "2026-12-14T08:00",
+     "url": "https://www.ticketweb.com/event/2027-onewe-6th-live-concert-substation-tickets/15094273"
+    }
+   },
+   "search": "ONEWE 원위 O! NEW E!volution VI USA tour Seattle Substation February 4 2027",
+   "sources": [
+    {
+     "label": "主办方 Leo Presents 西雅图场官方页（票价、开演/开门时间、18+）",
+     "url": "https://www.leopresents.com/tm-event/2027-onewe-world-tour-o-new-evolution-vi-in-usa-live-in-seattle-wa/"
+    },
+    {
+     "label": "allkpop（巡演官宣，12/7）",
+     "url": "https://www.allkpop.com/article/2026/12/onewe-to-tour-15-us-cities-from-new-york-to-seattle-in-early-2027"
+    },
+    {
+     "label": "K-POP SCOPE（12/12，公开发售 12/14 10:00 CST）",
+     "url": "https://www.kpopscope.com/articol/onewe-turneu-sua-2027-15-concerte-bilete-14-decembrie-2026?lang=en"
+    },
+    {
+     "label": "Bandsintown 场次页",
+     "url": "https://www.bandsintown.com/e/1041164275-onewe-at-substation"
+    }
+   ]
+  },
+  {
+   "id": "zb1-20270331",
+   "artist": "ZEROBASEONE（제로베이스원）",
+   "title": "2027 ZEROBASEONE WORLD TOUR [INTO THE V] · 西雅图站（首个北美巡演首站）",
+   "tag": "INTO THE V",
+   "status": {
+    "text": "场馆待公布",
+    "ok": true
+   },
+   "verified": true,
+   "timeTbd": true,
+   "start": "2027-03-31T00:00",
+   "venue": {
+    "name": "待公布（Seattle, WA）",
+    "address": "Seattle, WA"
+   },
+   "ticketUrl": "https://artist.mnetplus.world/main/stg/zerobaseone/contents/6b10d238747b5028ef00be6b",
+   "rows": [
+    {
+     "label": "官方面价",
+     "value": "待公布"
+    },
+    {
+     "label": "开演时间",
+     "value": "待公布",
+     "note": "官方公告只写 SEATTLE 2027.03.31（周三）"
+    },
+    {
+     "label": "场馆",
+     "value": "待公布",
+     "note": "WAKEONE 12/3 公告与海报均未写北美场馆；同日 HYUKOH 也在西雅图 Showbox 演出"
+    },
+    {
+     "label": "开票",
+     "value": "待公布",
+     "note": "官方称“各场细节另行公告”；Ticketmaster 艺人页尚无场次（koreaportal 12/3）"
+    },
+    {
+     "label": "阵容",
+     "value": "5 人（成韩彬、金知雄、石马修、金泰来、朴乾旭）"
+    }
+   ],
+   "search": "ZEROBASEONE 제로베이스원 INTO THE V world tour Seattle March 31 2027",
+   "sources": [
+    {
+     "label": "ZEROBASEONE 官方公告（Mnet Plus，2026-12-03）",
+     "url": "https://artist.mnetplus.world/main/stg/zerobaseone/contents/6b10d238747b5028ef00be6b"
+    },
+    {
+     "label": "Korea JoongAng Daily（12/3）",
+     "url": "https://www.koreajoongangdaily.com/entertainment/boy-band-zerobaseone-to-tour-north-america-for-first-time-next-year/13004899"
+    },
+    {
+     "label": "시애틀코리안데일리（12/4，西雅图场馆与开票待公布）",
+     "url": "http://www.seattlekdaily.com/news/articleView.html?idxno=23714"
     }
    ]
   },
@@ -244,8 +370,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "约 $75 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-12-07 快照（Ticket Network 最低 $74.99）"
+     "value": "约 $96 起",
+     "note": "转售价（非官方面价），TixScape 比价 2026-12-14 快照（Ticket Network 最低 $95.52）"
     },
     {
      "label": "年龄",
@@ -272,7 +398,7 @@
      "url": "https://goseeshows.com/seattle/shows/2027-03-31-showbox-at-the-market-hyukoh/"
     },
     {
-     "label": "TixScape 转售比价页（2026-12-07 快照）",
+     "label": "TixScape 转售比价页（2026-12-14 快照）",
      "url": "https://tixscape.com/s/e/8359259"
     }
    ]
@@ -356,7 +482,7 @@
     {
      "label": "开票",
      "value": "待公布",
-     "note": "2026-12-07 复查：Tacoma Dome 官网活动列表仍未出现 TXT；KPOPS 巡演页（12/3 更新）仍写 Tacoma “Tickets not announced”；BIGHIT 官方巡演页需 JS 渲染、抓取不到。亚洲场（高雄 3/6–7）12/1 起才公布开票，北美场馆、开演时刻和开票时间仍未公布，因此不设开票提醒"
+     "note": "2026-12-14 复查：Tacoma Dome 官网活动列表（排到 2027-08-14）仍未出现 TXT；KPOPS 巡演页（12/10 更新）仍写 Tacoma “Tickets not announced”；12/14 更新的 KoreanKorea 巡演表与 SSUL 北美巡演汇总也写场馆 TBA。北美场馆、开演时刻和开票时间仍未公布，因此不设开票提醒"
     }
    ],
    "search": "TOMORROW X TOGETHER TXT 투모로우바이투게더 STEAL THE WIND Tacoma 塔科马 2027-05-04",
@@ -374,7 +500,7 @@
      "url": "https://consequence.net/2026/08/tomorrow-x-together-2026-2027-steal-the-wind-world-tour-dates/"
     },
     {
-     "label": "KPOPS 巡演页（2026-12-07 查询）",
+     "label": "KPOPS 巡演页（2026-12-14 查询，12/10 更新）",
      "url": "https://www.kpops.co/en/artists/txt/topics/steal-the-wind-world-tour-2026-2027"
     }
    ]
@@ -404,7 +530,7 @@
     {
      "label": "转售起售价",
      "value": "约 $55 起",
-     "note": "转售价（非官方面价），TixScape 比价 2026-12-07 快照（西雅图 Lumen Field，Ticket Network 最低 $55.34）"
+     "note": "转售价（非官方面价），TixScape 比价 2026-12-14 快照（西雅图 Lumen Field，最低 $55.34；Concertlands 同日显示 $81 起，平台不同）"
     },
     {
      "label": "阵容",
@@ -441,7 +567,7 @@
      "url": "https://news.livenationentertainment.com/news/stray-kids-announce-2027-world-tour-run-it-across-north-america-europe-and-the-uk"
     },
     {
-     "label": "TixScape 转售比价页（2026-12-07 快照）",
+     "label": "TixScape 转售比价页（2026-12-14 快照）",
      "url": "https://tixscape.com/s/e/8361510"
     }
    ]
@@ -479,8 +605,8 @@
     },
     {
      "label": "转售起售价",
-     "value": "下午场约 $102 起 / 晚场约 $84 起",
-     "note": "多平台比价最低价（含转售，非官方面价），Concertlands 2026-12-07 快照。UPFRONT 比价页 12/7 仍停留在 11/21 数据，未再采用。"
+     "value": "下午场约 $124 起 / 晚场约 $99 起",
+     "note": "多平台比价最低价（含转售，非官方面价），Concertlands 2026-12-14 快照（Tacoma 周边列表）。"
     }
    ],
    "onsale": {
@@ -516,7 +642,7 @@
      "url": "https://upfront.tickets/guides/kpop-demon-hunters-golden-world-tour-tickets/"
     },
     {
-     "label": "Concertlands 西雅图周边 K-pop 比价（2026-12-07 快照）",
+     "label": "Concertlands 西雅图周边 K-pop 比价（2026-12-14 快照）",
      "url": "https://www.concertlands.com/states/washington/cities/seattle/genres/k-pop/pages/0"
     }
    ]

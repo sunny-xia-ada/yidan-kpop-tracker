@@ -1,7 +1,236 @@
 {
- "lastUpdated": "2026-12-07",
- "issue": "ISSUE 08 / DEC 2026",
+ "lastUpdated": "2026-12-14",
+ "issue": "ISSUE 09 / DEC 2026",
  "looks": [
+  {
+   "id": "st-kat-1212",
+   "category": "stage",
+   "artist": "A2O MAY",
+   "member": "KAT（凯特）",
+   "title": "BAD HABITS TONITE",
+   "where": "MBC 音乐中心 · 12/12（韩国回归舞台）",
+   "date": "2026-12-12",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/19-hGXCDaZk/maxres2.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "A2O MAY KAT《BAD HABITS TONITE》音乐中心直拍画面：黑白斜拼单肩上衣、黑色短裤、侧边垂下的黑色雪纺飘带和黑色过膝高跟长靴的全身造型",
+    "credit": "MBCkpop 官方「음중직캠」直拍画面"
+   },
+   "video": "19-hGXCDaZk",
+   "breakdown": {
+    "top": "黑色单肩不对称上衣，胸前一道白色斜拼色块，短款露一点腰",
+    "bottom": "黑色高腰短裤，一侧腰间垂下长长的黑色透明雪纺飘带",
+    "shoes": "黑色亮面过膝长靴，粗跟",
+    "accessories": "耳麦；画面中未见明显首饰",
+    "palette": "黑 · 白",
+    "brand": null
+   },
+   "swatches": [
+    "#121214",
+    "#f2f1ee",
+    "#3a3a3e"
+   ],
+   "point": "黑白斜拼单肩上衣 + 短裤 + 过膝靴，靠一条雪纺飘带做出不对称和动感；是很好抄的黑色 heels / Jazz Funk 课造型，飘带换成长纱巾系在腰上就行。",
+   "styles": [
+    "dark",
+    "glam"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중직캠] A2O MAY KAT – BAD HABITS TONITE FanCam | 쇼! 음악중심（2026-12-12）",
+     "url": "https://www.youtube.com/watch?v=19-hGXCDaZk"
+    },
+    {
+     "label": "MBCkpop：A2O MAY – BAD HABITS TONITE | Show! MusicCore（2026-12-12 完整舞台）",
+     "url": "https://www.youtube.com/watch?v=K8ImFXEE8JY"
+    }
+   ]
+  },
+  {
+   "id": "st-aura-1212",
+   "category": "stage",
+   "artist": "tripleS Aura",
+   "member": "SEOYEON（尹瑞妍）& JOOBIN（朱斌）",
+   "title": "Dream Drip",
+   "where": "MBC 音乐中心 · 12/12（小分队出道舞台）",
+   "date": "2026-12-12",
+   "body": "full",
+   "image": {
+    "src": "https://i.ytimg.com/vi/sJmT4Yzs3Sw/maxres1.jpg",
+    "frame": "fancam",
+    "width": 1280,
+    "height": 720,
+    "alt": "tripleS Aura《Dream Drip》音乐中心全员直拍画面：左为尹瑞妍的白色露肩毛绒针织 + 白色迷你裙 + 白色腿套，右为朱斌的淡紫灰镂空针织短袖 + 白色迷你裙 + 白色连裤袜和玛丽珍鞋",
+    "credit": "MBCkpop 官方「음중풀캠」全员直拍画面（居中两人）"
+   },
+   "video": "sJmT4Yzs3Sw",
+   "breakdown": {
+    "top": "尹瑞妍：白色露肩毛绒针织衫，脖子绕一条白色细针织围巾；朱斌：淡紫灰色镂空针织短袖衫，配同色针织袖套和针织颈带",
+    "bottom": "两人都是白色蓬松迷你裙（朱斌的裙摆是蕾丝边）",
+    "shoes": "尹瑞妍：白色针织腿套 + 白色短靴；朱斌：白色连裤袜 + 浅色玛丽珍平底鞋",
+    "accessories": "手持话筒；耳返",
+    "palette": "奶白 · 淡紫灰 · 白",
+    "brand": null
+   },
+   "swatches": [
+    "#f4f1ec",
+    "#b9b4c6",
+    "#ffffff",
+    "#d9d4e3"
+   ],
+   "point": "全白 + 一点淡紫的冬季抒情舞台：毛绒或镂空针织 + 白色迷你裙 + 白腿套 / 白袜，颜色只用一个色系，靠针织纹理和腿套出层次。",
+   "styles": [
+    "romantic",
+    "minimal"
+   ],
+   "sources": [
+    {
+     "label": "MBCkpop：[#음중풀캠] tripleS Aura – Dream Drip FullCam | 쇼! 음악중심（2026-12-12）",
+     "url": "https://www.youtube.com/watch?v=sJmT4Yzs3Sw"
+    },
+    {
+     "label": "MBCkpop：[#최애직캠] tripleS Aura YOON SEOYEON – Dream Drip（2026-12-12，半身细节）",
+     "url": "https://www.youtube.com/watch?v=AgN1AoOINNM"
+    },
+    {
+     "label": "MBCkpop：[#최애직캠] tripleS Aura JOOBIN – Dream Drip（2026-12-12，半身细节）",
+     "url": "https://www.youtube.com/watch?v=miitBVxb1ac"
+    }
+   ]
+  },
+  {
+   "id": "mg-annie-w-denim",
+   "category": "magazine",
+   "artist": "ALLDAY PROJECT",
+   "member": "ANNIE（安妮）",
+   "title": "W Korea 2027 Vol.1 封面「A New Hope」",
+   "where": "W Korea · 2027 Vol.1（1 月号）封面 · 2026-12-14 公开",
+   "date": "2026-12-14",
+   "body": "full",
+   "image": {
+    "src": "https://img.wkorea.com/w/2026/12/style_6b1f4b3b9a229-1056x1400.jpg",
+    "frame": "contain",
+    "width": 1056,
+    "height": 1400,
+    "alt": "ALLDAY PROJECT 安妮 W Korea 2027 Vol.1 封面全身照：驼色短款皮夹克敞开、灰色系带三角内衣式上衣露腰、蓝色水洗宽松直筒牛仔裤和黑色细带凉鞋",
+    "credit": "W Korea（官方封面图，摄影 박종하）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "驼色短款皮夹克（拉链口袋）敞开穿，里面是灰色系带三角内衣式上衣，露出整段腰",
+    "bottom": "中蓝色水洗宽松直筒牛仔裤，低腰、裤长盖到脚面",
+    "shoes": "黑色细带凉鞋",
+    "accessories": "—（画面中未见明显配饰）",
+    "palette": "驼色 · 灰 · 牛仔蓝 · 黑",
+    "brand": null
+   },
+   "swatches": [
+    "#c49a6c",
+    "#8e9399",
+    "#4a6584",
+    "#151515"
+   ],
+   "point": "短夹克 + 露腰小上衣 + 低腰宽松牛仔，上短下长的比例几乎就是一丹爱穿的“宽松牛仔 + 贴身短上衣”公式；驼色皮夹克换成任何短款外套都成立。",
+   "styles": [
+    "minimal",
+    "y2k"
+   ],
+   "sources": [
+    {
+     "label": "W Korea：더블유 코리아 Vol.1 커버, 올데이 프로젝트 애니（2026-12-14，摄影 박종하、造型 박민희）",
+     "url": "https://www.wkorea.com/2026/12/14/%eb%8d%94%eb%b8%94%ec%9c%a0-%ec%bd%94%eb%a6%ac%ec%95%84-vol-1-%ec%bb%a4%eb%b2%84-%ec%98%ac%eb%8d%b0%ec%9d%b4-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-%ec%95%a0%eb%8b%88/"
+    }
+   ]
+  },
+  {
+   "id": "mg-annie-w-lace",
+   "category": "magazine",
+   "artist": "ALLDAY PROJECT",
+   "member": "ANNIE（安妮）",
+   "title": "W Korea 2027 Vol.1 封面「A New Hope」",
+   "where": "W Korea · 2027 Vol.1（1 月号）封面 · 2026-12-14 公开",
+   "date": "2026-12-14",
+   "body": "full",
+   "image": {
+    "src": "https://img.wkorea.com/w/2026/12/style_6b1f4b2fd66b6-1056x1400.jpg",
+    "frame": "contain",
+    "width": 1056,
+    "height": 1400,
+    "alt": "ALLDAY PROJECT 安妮 W Korea 2027 Vol.1 黑白封面全身照：黑色蕾丝深 V 镂空系带背心、黑色高腰紧身长裤和黑色尖头鞋",
+    "credit": "W Korea（官方封面图，摄影 박종하）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "黑色蕾丝无袖背心，深 V 领口中间有水滴形镂空和细系带",
+    "bottom": "黑色高腰紧身长裤，裤长到脚踝",
+    "shoes": "黑色尖头鞋（黑白照片，细节较暗）",
+    "accessories": "—（画面中未见明显配饰）",
+    "palette": "全黑（黑白照片）",
+    "brand": null
+   },
+   "swatches": [
+    "#0f0f10",
+    "#2b2b2d",
+    "#e9e6e1"
+   ],
+   "point": "蕾丝镂空背心 + 高腰紧身裤，一身黑但上身透、下身实，腰线拉得很高；适合 Jazz Funk 课把紧身裤换成高腰喇叭裤。",
+   "styles": [
+    "dark",
+    "glam"
+   ],
+   "sources": [
+    {
+     "label": "W Korea：더블유 코리아 Vol.1 커버, 올데이 프로젝트 애니（2026-12-14，摄影 박종하、造型 박민희）",
+     "url": "https://www.wkorea.com/2026/12/14/%eb%8d%94%eb%b8%94%ec%9c%a0-%ec%bd%94%eb%a6%ac%ec%95%84-vol-1-%ec%bb%a4%eb%b2%84-%ec%98%ac%eb%8d%b0%ec%9d%b4-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-%ec%95%a0%eb%8b%88/"
+    }
+   ]
+  },
+  {
+   "id": "bg-ireneisgood-slacks-20261209",
+   "category": "blogger",
+   "artist": "Irene Kim（아이린）",
+   "member": "@ireneisgood",
+   "title": "黑色短外套 + 黑色锥形西裤 + 皱褶乐福鞋 + 深棕托特",
+   "where": "COSMOPOLITAN Korea 转载 · @ireneisgood · 2026-12-09（Instagram 原帖日期转载未注明）",
+   "date": "2026-12-09",
+   "body": "full",
+   "image": {
+    "src": "https://www.cosmopolitan.co.kr/resources/online/online_image/2026/12/09/a0b6f509-ffb5-445e-9c96-c39c6792bd64.jpg",
+    "frame": "contain",
+    "width": 1080,
+    "height": 1350,
+    "alt": "模特 Irene Kim（@ireneisgood）侧身全身照：黑色短款外套、白色领口内搭、黑色锥形西裤、黑色皱褶乐福鞋，肩背大号深棕色皮革托特包，手拿咖啡",
+    "credit": "COSMOPOLITAN Korea（转载 @ireneisgood）"
+   },
+   "video": null,
+   "breakdown": {
+    "top": "黑色短款外套，领口露出浅色内搭（来源写明另一张图里脖子上围了图案丝巾）",
+    "bottom": "黑色西裤，裤腿往下收窄的桶形 / 锥形版型，裤脚盖到脚背（来源写明：배럴 핏 블랙 슬랙스）",
+    "shoes": "黑色皱褶乐福鞋（来源写明：주름진 블랙 로퍼）",
+    "accessories": "大号深棕色皮革托特包（来源写明：짙은 브라운 토트백）；银色手表",
+    "palette": "黑 · 深棕 · 白",
+    "brand": null
+   },
+   "swatches": [
+    "#141414",
+    "#4a2f22",
+    "#f1eee8",
+    "#b9b9b9"
+   ],
+   "point": "上下全黑的通勤套装，用一只大号深棕皮包把颜色变柔和；西裤选往下收的桶形，配皱褶乐福鞋就不会像面试服。",
+   "styles": [
+    "minimal"
+   ],
+   "sources": [
+    {
+     "label": "COSMOPOLITAN Korea：와이드 슬랙스가 유독 부해 보인 날, 김나영은 재킷을 짧게 입었어요（2026-12-09，图注 @ireneisgood）",
+     "url": "https://www.cosmopolitan.co.kr/article/1914580"
+    }
+   ]
+  },
   {
    "id": "st-wonhee-1205",
    "category": "stage",
@@ -1123,53 +1352,6 @@
    ]
   },
   {
-   "id": "mg-winter-polo",
-   "category": "magazine",
-   "artist": "aespa",
-   "member": "WINTER",
-   "title": "Harper's BAZAAR Korea 2026 年 12 月号 × Polo Ralph Lauren《Winter is Coming》",
-   "where": "Harper's BAZAAR Korea · 2026 年 12 月号 · 2026-11-16 线上公开",
-   "date": "2026-11-16",
-   "body": "full",
-   "image": {
-    "src": "https://cdn.topstarnews.net/news/photo/202611/16277567_2089919_2532.jpg",
-    "frame": "contain",
-    "width": 800,
-    "height": 1000,
-    "alt": "aespa WINTER 坐在椅子上的全身画报：灰色绞花针织羽绒服、黑色背心、黑色垂坠开衩长裙和银色民族风宽腰带，赤脚",
-    "credit": "Harper's BAZAAR Korea（经 톱스타뉴스 刊出的官方画报图）"
-   },
-   "video": null,
-   "breakdown": {
-    "top": "灰色绞花针织面料羽绒服（胸前小马标）披在肩上，内搭黑色圆领背心",
-    "bottom": "黑色垂坠感开衩长裙",
-    "shoes": "画面中赤脚，未穿鞋",
-    "accessories": "银色大圆扣（concho）宽腰带",
-    "palette": "灰 · 黑 · 银",
-    "brand": "Polo Ralph Lauren（来源写明：画报中服装和配饰均为 Polo Ralph Lauren）"
-   },
-   "swatches": [
-    "#7d8790",
-    "#121114",
-    "#b9bcc0"
-   ],
-   "point": "蓬松羽绒服随意披在肩上，里面是黑背心配长裙，一条银扣宽腰带把腰线提出来，冬天的厚外套也能穿出比例感。",
-   "styles": [
-    "minimal",
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "Harper's BAZAAR Korea：윈터의 계절, 겨울! 폴로 랄프 로렌과 함께한 특별한 홀리데이（2026-11-16）",
-     "url": "https://www.harpersbazaar.co.kr/article/1913096"
-    },
-    {
-     "label": "톱스타뉴스：에스파 윈터, '하퍼스 바자' 12월호서 폴로 랄프 로렌 화보 공개（图源）",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16277567"
-    }
-   ]
-  },
-  {
    "id": "bg-onnuk-padding-20261111",
    "category": "blogger",
    "artist": "오눅 Onnuk（时尚博主）",
@@ -1381,258 +1563,6 @@
     {
      "label": "Harper's BAZAAR Korea：《데님 쇼츠, 다들 이렇게 입고 있습니다》（2026-08-04，图注写作 @ireneisgood_，账号为 @ireneisgood）",
      "url": "https://www.harpersbazaar.co.kr/article/1907360"
-    }
-   ]
-  },
-  {
-   "id": "st-zena-inside-1111",
-   "category": "stage",
-   "artist": "RESCENE",
-   "member": "ZENA",
-   "title": "백화요란 (Inside Out)",
-   "where": "Show Champion · 11/11",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/jpv0Pm12PVc/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "RESCENE ZENA《백화요란 (Inside Out)》Show Champion 直拍画面，坐在椅子上的全身西装造型",
-    "credit": "ALL THE K-POP（Show Champion 官方）直拍画面"
-   },
-   "video": "jpv0Pm12PVc",
-   "breakdown": {
-    "top": "黑色西装外套 + 白衬衫 + 黑色领带",
-    "bottom": "黑色西装长裤",
-    "shoes": "黑色皮鞋",
-    "accessories": "高马尾",
-    "palette": "黑 · 白",
-    "brand": null
-   },
-   "swatches": [
-    "#121114",
-    "#f4f2f5"
-   ],
-   "point": "整套黑西装配白衬衫和窄领带，高马尾让中性西装多一点利落感。",
-   "styles": [
-    "dark",
-    "minimal"
-   ],
-   "sources": [
-    {
-     "label": "ALL THE K-POP：ZENA 直拍（Show Champion EP.618 · 2026-11-11）",
-     "url": "https://www.youtube.com/watch?v=jpv0Pm12PVc"
-    }
-   ]
-  },
-  {
-   "id": "st-mei-1111",
-   "category": "stage",
-   "artist": "SAY MY NAME",
-   "member": "MEI",
-   "title": "꾸꾸꾸+8llowme",
-   "where": "Show Champion · 11/11",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/ng-RtOzplo0/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "SAY MY NAME MEI《꾸꾸꾸+8llowme》Show Champion 直拍画面，浅蓝针织上衣配白色短裤和毛绒袜套，全身",
-    "credit": "ALL THE K-POP（Show Champion 官方）直拍画面"
-   },
-   "video": "ng-RtOzplo0",
-   "breakdown": {
-    "top": "浅蓝色薄针织长袖上衣",
-    "bottom": "白色短裤（腰间叠浅蓝层次）",
-    "shoes": "白色毛绒袜套盖住鞋面（鞋看不清）",
-    "accessories": "金色双麻花辫",
-    "palette": "浅蓝 · 白",
-    "brand": null
-   },
-   "swatches": [
-    "#a9c8e8",
-    "#f6f4f2"
-   ],
-   "point": "浅蓝 + 白一整套很冬日，毛绒袜套是这套最出效果的单品。",
-   "styles": [
-    "y2k",
-    "romantic"
-   ],
-   "sources": [
-    {
-     "label": "ALL THE K-POP：MEI 直拍（Show Champion EP.618 · 2026-11-11）",
-     "url": "https://www.youtube.com/watch?v=ng-RtOzplo0"
-    }
-   ]
-  },
-  {
-   "id": "st-dohee-1111",
-   "category": "stage",
-   "artist": "SAY MY NAME",
-   "member": "DOHEE",
-   "title": "꾸꾸꾸+8llowme",
-   "where": "Show Champion · 11/11",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/ZZUqqGZ381U/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "SAY MY NAME DOHEE《꾸꾸꾸+8llowme》Show Champion 直拍画面，浅蓝修身长袖配白色蛋糕裙和毛绒袜套，全身",
-    "credit": "ALL THE K-POP（Show Champion 官方）直拍画面"
-   },
-   "video": "ZZUqqGZ381U",
-   "breakdown": {
-    "top": "浅蓝色修身长袖开衫",
-    "bottom": "白色多层荷叶边蛋糕短裙",
-    "shoes": "白色毛绒袜套（鞋看不清）",
-    "accessories": "耳麦 · 发夹",
-    "palette": "浅蓝 · 白",
-    "brand": null
-   },
-   "swatches": [
-    "#a9c8e8",
-    "#f6f4f2"
-   ],
-   "point": "修身短开衫配蓬蓬蛋糕裙，上紧下松，甜但不显乱。",
-   "styles": [
-    "romantic",
-    "y2k"
-   ],
-   "sources": [
-    {
-     "label": "ALL THE K-POP：DOHEE 直拍（Show Champion EP.618 · 2026-11-11）",
-     "url": "https://www.youtube.com/watch?v=ZZUqqGZ381U"
-    }
-   ]
-  },
-  {
-   "id": "st-ihyun-1111",
-   "category": "stage",
-   "artist": "Baby DONT Cry",
-   "member": "이현",
-   "title": "Replay",
-   "where": "Show Champion · 11/11",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/asSL_62L0Jo/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "Baby DONT Cry 이현《Replay》Show Champion 直拍画面，黑色毛线帽、印花背心配黑色蓬蓬短裙，全身",
-    "credit": "ALL THE K-POP（Show Champion 官方）直拍画面"
-   },
-   "video": "asSL_62L0Jo",
-   "breakdown": {
-    "top": "黑色无袖印花上衣",
-    "bottom": "黑色蓬蓬短裙",
-    "shoes": "白色及膝袜 + 黑色鞋",
-    "accessories": "黑色毛线帽",
-    "palette": "全黑 + 白袜",
-    "brand": null
-   },
-   "swatches": [
-    "#121114",
-    "#f4f2f5"
-   ],
-   "point": "全黑里用一双白色长袜断开，毛线帽让舞台装更像日常街头。",
-   "styles": [
-    "dark",
-    "y2k"
-   ],
-   "sources": [
-    {
-     "label": "ALL THE K-POP：이현 直拍（Show Champion EP.618 · 2026-11-11）",
-     "url": "https://www.youtube.com/watch?v=asSL_62L0Jo"
-    }
-   ]
-  },
-  {
-   "id": "st-mia-1111",
-   "category": "stage",
-   "artist": "Baby DONT Cry",
-   "member": "MIA",
-   "title": "Replay",
-   "where": "Show Champion · 11/11",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/kOeSbVXL9p8/maxres1.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "Baby DONT Cry MIA《Replay》Show Champion 直拍画面，星星印花 T 恤、百褶短裙配花纹丝袜和袜套，全身",
-    "credit": "ALL THE K-POP（Show Champion 官方）直拍画面"
-   },
-   "video": "kOeSbVXL9p8",
-   "breakdown": {
-    "top": "黑色星星图案印花短袖 T 恤",
-    "bottom": "黑色百褶短裙",
-    "shoes": "粉白袜套 + 黑色厚底鞋",
-    "accessories": "黑色花纹丝袜",
-    "palette": "黑 · 粉白",
-    "brand": null
-   },
-   "swatches": [
-    "#121114",
-    "#f1d9df"
-   ],
-   "point": "花纹丝袜 + 袜套 + 厚底鞋，腿部层次是这套重点，上身一件印花 T 就够。",
-   "styles": [
-    "dark",
-    "y2k"
-   ],
-   "sources": [
-    {
-     "label": "ALL THE K-POP：MIA 直拍（Show Champion EP.618 · 2026-11-11）",
-     "url": "https://www.youtube.com/watch?v=kOeSbVXL9p8"
-    }
-   ]
-  },
-  {
-   "id": "st-beni-1111",
-   "category": "stage",
-   "artist": "Baby DONT Cry",
-   "member": "BENI",
-   "title": "Replay",
-   "where": "Show Champion · 11/11",
-   "date": "2026-11-11",
-   "body": "full",
-   "image": {
-    "src": "https://i.ytimg.com/vi/yYAT3YS0kUg/maxres2.jpg",
-    "frame": "fancam",
-    "width": 1280,
-    "height": 720,
-    "alt": "Baby DONT Cry BENI《Replay》Show Champion 直拍画面，紫黑格纹吊带上衣配同色百褶短裙和系带短靴，全身",
-    "credit": "ALL THE K-POP（Show Champion 官方）直拍画面"
-   },
-   "video": "yYAT3YS0kUg",
-   "breakdown": {
-    "top": "紫黑格纹吊带短上衣（带星星图案）",
-    "bottom": "同色格纹百褶短裙",
-    "shoes": "黑色系带厚底短靴",
-    "accessories": "—（画面中未见明显配饰）",
-    "palette": "紫 · 黑格纹",
-    "brand": null
-   },
-   "swatches": [
-    "#5b4a7a",
-    "#121114"
-   ],
-   "point": "上下同一块格纹布料做成套装，配黑色短靴压住甜感。",
-   "styles": [
-    "preppy",
-    "dark"
-   ],
-   "sources": [
-    {
-     "label": "ALL THE K-POP：BENI 直拍（Show Champion EP.618 · 2026-11-11）",
-     "url": "https://www.youtube.com/watch?v=yYAT3YS0kUg"
     }
    ]
   }
